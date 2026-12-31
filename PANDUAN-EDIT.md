@@ -4,7 +4,7 @@
 
 Edit `lib/portfolio/profile.ts` untuk nama, universitas, email, domain kerja, skills, dan tautan opsional. Teks pengantar utama berada di `components/portfolio/hero.tsx`; metadata ada di `app/layout.tsx`.
 
-- `github` saat ini adalah URL repository yang diberikan dalam brief, dengan label GitHub / Source.
+- `github` saat ini mengarah ke profil GitHub, dengan label GitHub Profile.
 - `linkedIn` dan `cv` bernilai `null`. Komponen menampilkan tautan hanya setelah nilainya diisi.
 - Untuk CV, simpan PDF asli misalnya di `public/documents/fulvian-cv.pdf`, lalu set `cv: "/documents/fulvian-cv.pdf"`. Buka file tersebut untuk memeriksa isi sebelum mengaktifkan tombol.
 - Isi `linkedIn` dengan URL profil asli yang sudah dikonfirmasi.

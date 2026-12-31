@@ -4,37 +4,58 @@ export const projects: Project[] = [
   {
     id: "01",
     roleDescription:
-      "My work centered on requirements, system analysis, project coordination, and quality assurance. Frontend and backend development were coordinated with the team, with occasional technical contributions from me.",
-    slug: "lims",
+      "I implemented and evaluated the self-healing WebDriver wrapper and developed the primary Anugrah Jaya system under test. Two QA practitioners provided validation feedback.",
+    slug: "self-healing-selenium",
     approach:
-      "Start with stakeholder requirements, translate them into a system scope, coordinate implementation, and validate behavior through manual and automated testing.",
+      "Wrap WebDriver lookups with compatible-candidate filtering and weighted similarity matching, then evaluate locator recovery through controlled DOM changes and CSV logs.",
     status:
-      "Stakeholder review and feedback-driven revisions are documented. A final release status and production impact have not been documented.",
-    title: "Laboratory Information Management System (LIMS)",
-    category: "Delivery & quality",
-    disciplines: ["Delivery", "Quality"],
-    context: "Laboratory system",
-    role: "Project Manager & QA",
+      "Implemented and evaluated as academic research. Results are limited to the evaluated dataset and scenarios; recovery does not guarantee correct element selection.",
+    title: "Self-Healing Selenium Research",
+    role: "Research / Quality Engineering",
+    category: "Research",
+    disciplines: ["Research", "Quality"],
+    context: "Implemented & evaluated",
     summary:
-      "A system for laboratory document tracking and management, shaped through stakeholder requirements, team coordination, and testing.",
-    tags: [
-      "Requirement analysis",
-      "System analysis",
-      "Manual testing",
-      "Playwright",
-    ],
-    problem: "The laboratory needed a system to track and manage documents.",
+      "Recovering broken DOM locators with similarity matching, inside the Selenium workflow.",
+    tags: ["Java 21", "Selenium", "Maven", "Similarity matching"],
+    problem:
+      "A changed element ID or DOM structure can break an automated test even when the application's behavior stays the same.",
     contribution: [
-      "Discussed and gathered requirements with stakeholders, then performed system analysis.",
-      "Coordinated frontend and backend development, project progress, and direct stakeholder communication; occasionally contributed to technical work.",
-      "Performed manual testing and built test automation using Playwright.",
-      "Presented project progress in Jakarta to 11 stakeholders, including division leadership, and coordinated revisions based on their feedback.",
+      "Built a WebDriver wrapper with candidate filtering and weighted text, locator, and position similarity.",
+      "Implemented element profiles, DOM mutation scenarios, and CSV logging for recovery outcomes.",
+      "Evaluated 104 healing attempts across 23 systems under test and collected feedback from two QA practitioners.",
     ],
     outcome:
-      "Project progress was presented to stakeholders, and revisions were coordinated from their feedback.",
+      "96 of 104 attempts recovered (92.31% HSR). The 96 accepted recoveries included 11 false positives, giving an FPR of 11.46%.",
+    note: "Academic research. Results describe the evaluated dataset, not guaranteed performance on every website.",
   },
   {
     id: "02",
+    roleDescription:
+      "I independently handled requirement understanding, UI/design, frontend and backend implementation, and deployment.",
+    slug: "digital-archive",
+    approach:
+      "Carry the internal document-management need through requirement understanding, UI design, Laravel implementation, and deployment.",
+    status:
+      "The system was implemented and deployed. Interest from another section is documented; adoption counts and performance metrics are not available.",
+    title: "Digital Archive System",
+    category: "Full-stack development",
+    disciplines: ["Development", "Delivery"],
+    context: "Internal system",
+    role: "Full-Stack Developer",
+    summary:
+      "An independently developed Laravel system for internal document management and archival needs.",
+    tags: ["Laravel", "UI/design", "Full-stack development", "Deployment"],
+    problem: "An internal team needed a way to manage and archive documents.",
+    contribution: [
+      "Independently handled requirement understanding and UI/design.",
+      "Built the frontend and backend using Laravel, then handled deployment.",
+    ],
+    outcome:
+      "After implementation, personnel from another section expressed interest in a similar system for their area.",
+  },
+  {
+    id: "03",
     roleDescription:
       "I managed the project and built the client-facing Vue.js frontend in a two-person team. Laravel was used for the backend/admin; that project technology is separate from my frontend contribution.",
     slug: "sapi-berkah-amanah",
@@ -65,57 +86,36 @@ export const projects: Project[] = [
       "Customers can browse the animal catalog and continue the ordering process through WhatsApp.",
   },
   {
-    id: "03",
-    roleDescription:
-      "I independently handled requirement understanding, UI/design, frontend and backend implementation, and deployment.",
-    slug: "digital-archive",
-    approach:
-      "Carry the internal document-management need through requirement understanding, UI design, Laravel implementation, and deployment.",
-    status:
-      "The system was implemented and deployed. Interest from another section is documented; adoption counts and performance metrics are not available.",
-    title: "Digital Archive System",
-    category: "Full-stack development",
-    disciplines: ["Development", "Delivery"],
-    context: "Internal system",
-    role: "Full-Stack Developer",
-    summary:
-      "An independently developed Laravel system for internal document management and archival needs.",
-    tags: ["Laravel", "UI/design", "Full-stack development", "Deployment"],
-    problem: "An internal team needed a way to manage and archive documents.",
-    contribution: [
-      "Independently handled requirement understanding and UI/design.",
-      "Built the frontend and backend using Laravel, then handled deployment.",
-    ],
-    outcome:
-      "After implementation, personnel from another section expressed interest in a similar system for their area.",
-  },
-  {
     id: "04",
     roleDescription:
-      "I implemented and evaluated the self-healing WebDriver wrapper and developed the primary Anugrah Jaya system under test. Two QA practitioners provided validation feedback.",
-    slug: "self-healing-selenium",
+      "My work centered on requirements, system analysis, project coordination, and quality assurance. Frontend and backend development were coordinated with the team, with occasional technical contributions from me.",
+    slug: "lims",
     approach:
-      "Wrap WebDriver lookups with compatible-candidate filtering and weighted similarity matching, then evaluate locator recovery through controlled DOM changes and CSV logs.",
+      "Start with stakeholder requirements, translate them into a system scope, coordinate implementation, and validate behavior through manual and automated testing.",
     status:
-      "Implemented and evaluated as academic research. Results are limited to the evaluated dataset and scenarios; recovery does not guarantee correct element selection.",
-    title: "Self-Healing Selenium Research",
-    role: "Research / Quality Engineering",
-    category: "Research",
-    disciplines: ["Research", "Quality"],
-    context: "Implemented & evaluated",
+      "Stakeholder review and feedback-driven revisions are documented. A final release status and production impact have not been documented.",
+    title: "Laboratory Information Management System (LIMS)",
+    category: "Delivery & quality",
+    disciplines: ["Delivery", "Quality"],
+    context: "Laboratory system",
+    role: "Project Manager & QA",
     summary:
-      "Recovering broken DOM locators with similarity matching, inside the Selenium workflow.",
-    tags: ["Java 21", "Selenium", "Maven", "Similarity matching"],
-    problem:
-      "A changed element ID or DOM structure can break an automated test even when the application's behavior stays the same.",
+      "A system for laboratory document tracking and management, shaped through stakeholder requirements, team coordination, and testing.",
+    tags: [
+      "Requirement analysis",
+      "System analysis",
+      "Manual testing",
+      "Playwright",
+    ],
+    problem: "The laboratory needed a system to track and manage documents.",
     contribution: [
-      "Built a WebDriver wrapper with candidate filtering and weighted text, locator, and position similarity.",
-      "Implemented element profiles, DOM mutation scenarios, and CSV logging for recovery outcomes.",
-      "Evaluated 104 healing attempts across 23 systems under test and collected feedback from two QA practitioners.",
+      "Discussed and gathered requirements with stakeholders, then performed system analysis.",
+      "Coordinated frontend and backend development, project progress, and direct stakeholder communication; occasionally contributed to technical work.",
+      "Performed manual testing and built test automation using Playwright.",
+      "Presented project progress in Jakarta to 11 stakeholders, including division leadership, and coordinated revisions based on their feedback.",
     ],
     outcome:
-      "96 of 104 attempts recovered (92.31% HSR). The 96 accepted recoveries included 11 false positives, giving an FPR of 11.46%.",
-    note: "Academic research. Results describe the evaluated dataset, not guaranteed performance on every website.",
+      "Project progress was presented to stakeholders, and revisions were coordinated from their feedback.",
   },
 ];
 

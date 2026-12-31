@@ -14,6 +14,11 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
   ]),
   {
+    // next/link throws in the vinext 1.0.0-beta.5 production bundle and blocks
+    // navigation, so internal links are plain anchors.
+    rules: { "@next/next/no-html-link-for-pages": "off" },
+  },
+  {
     files: ["components/ui/**/*.{ts,tsx}", "hooks/use-mobile.ts"],
     rules: {
       // These files are vendored verbatim from shadcn@4.17.0. Keep the

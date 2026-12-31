@@ -9,7 +9,11 @@ import { TypedDescriptor } from "./typed-descriptor";
 function Portrait() {
   const [failed, setFailed] = useState(false);
   return (
-    <div className="portrait-stage" data-reveal data-reveal-delay="2">
+    <div
+      className={`portrait-stage${profile.portrait.src && !failed ? "" : " is-empty"}`}
+      data-reveal
+      data-reveal-delay="2"
+    >
       <div className="portrait-plane" aria-hidden="true">
         <span />
         <span />
@@ -49,7 +53,7 @@ function IronManBlueprintHero() {
       <div className="container">
         <div className="edition-folio">
           <span className="eyebrow">
-            SPECIFICATION 03 / SOFTWARE ENGINEERING, SYSTEMS ANALYSIS &amp; QA
+            SPECIFICATION 03 / WEB DEVELOPMENT &amp; QA ENGINEERING
           </span>
           <span className="eyebrow hero-edition">{profile.university}</span>
         </div>
@@ -58,15 +62,15 @@ function IronManBlueprintHero() {
           <div className="stark-hero-copy">
             <p className="hero-greeting">{profile.name}</p>
             <h1 id="hero-title">
-              I build.
+              Software
               <br />
-              <span>I test.</span>
+              <span>engineer.</span>
             </h1>
             <TypedDescriptor />
             <p className="hero-description">
-              From stakeholder requirements to verified delivery. I connect
-              system analysis, project coordination, web implementation, and
-              automated quality checks across every build.
+              I build web apps with Laravel, Vue.js, and React. I also test
+              software by hand and with Playwright, Katalon Studio, and
+              Selenium, including research evaluated across 23 systems.
             </p>
             <div className="hero-actions">
               <a href="#projects" className="button primary">
@@ -186,8 +190,8 @@ function IronManBlueprintHero() {
             <dd>92.31%</dd>
           </div>
           <div>
-            <dt>Primary SUT False Positives</dt>
-            <dd>0%</dd>
+            <dt>False Positive Rate (23 SUTs)</dt>
+            <dd>11.46%</dd>
           </div>
           <div>
             <dt>Practitioner QA Validation</dt>
@@ -227,17 +231,17 @@ function BarcelonaMatchdayHero() {
               </div>
             </div>
             <h1 id="hero-title">
-              I build.
+              Software
               <br />
               <span>
-                <em>I test.</em>
+                <em>engineer.</em>
               </span>
             </h1>
             <TypedDescriptor />
             <p className="hero-description">
-              From stakeholder requirements to verified software. Like
-              positional play on the pitch, I keep analysis, coordination,
-              development, and quality connected from kickoff to delivery.
+              I build web apps with Laravel, Vue.js, and React. I also test
+              software by hand and with Playwright, Katalon Studio, and
+              Selenium, including research evaluated across 23 systems.
             </p>
             <div className="hero-actions">
               <a href="#projects" className="button primary">
@@ -334,15 +338,15 @@ function BarcelonaMatchdayHero() {
               </a>
               <a href="#focus" className="pitch-node node-left">
                 <span className="pitch-shirt blau">02</span>
-                <strong>Software Development</strong>
+                <strong>QA Engineering</strong>
               </a>
               <a href="#focus" className="pitch-node node-right">
                 <span className="pitch-shirt grana">03</span>
-                <strong>Quality Engineering</strong>
+                <strong>Systems Analysis</strong>
               </a>
               <a href="#focus" className="pitch-node node-pivot">
                 <span className="pitch-shirt gold">01</span>
-                <strong>Systems Analysis</strong>
+                <strong>Web Development</strong>
               </a>
             </div>
             <div className="barca-pitch-caption">
@@ -374,7 +378,7 @@ export function Hero() {
       <div className="container">
         <div className="edition-folio" data-reveal>
           <span className="eyebrow">
-            SOFTWARE ENGINEERING, ANALYSIS &amp; QUALITY
+            WEB DEVELOPMENT &amp; QA ENGINEERING
           </span>
           <span className="eyebrow hero-edition">
             {theme === "light"
@@ -389,17 +393,17 @@ export function Hero() {
               Hi, I’m Fulvian.
             </p>
             <h1 id="hero-title">
-              I build.
+              Software
               <br />
               <span>
-                <em>I test.</em>
+                <em>engineer.</em>
               </span>
             </h1>
             <TypedDescriptor />
             <p className="hero-description" data-reveal data-reveal-delay="1">
-              From understanding requirements to delivering software. I connect
-              analysis, coordination, development, and quality throughout the
-              process.
+              I build web apps with Laravel, Vue.js, and React. I also test
+              software by hand and with Playwright, Katalon Studio, and
+              Selenium, including research evaluated across 23 systems.
             </p>
             <div className="hero-actions" data-reveal data-reveal-delay="2">
               <a href="#projects" className="button primary">

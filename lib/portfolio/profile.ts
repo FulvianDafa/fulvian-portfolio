@@ -10,7 +10,7 @@ export const profile = {
   },
   cv: null as string | null,
   linkedIn: null as string | null,
-  github: "https://github.com/FulvianDafa/fulvian-portfolio",
+  github: "https://github.com/FulvianDafa",
   emails: [
     { label: "Personal email", address: "fulviandafa23@gmail.com" },
     { label: "Academic email", address: "fulvian.dafa23@upi.edu" },
@@ -19,22 +19,22 @@ export const profile = {
 
 export const focusAreas = [
   {
-    title: "Requirements & Systems Analysis",
-    short: "Understand the problem.",
-    description:
-      "Turn stakeholder conversations into requirements and a clearer picture of how the system should work.",
-  },
-  {
-    title: "Software Development",
+    title: "Web Development",
     short: "Build with purpose.",
     description:
       "Translate requirements into usable interfaces and web systems, with contributions grounded in each project’s scope.",
   },
   {
-    title: "Quality Engineering",
+    title: "QA Engineering",
     short: "Question. Test. Refine.",
     description:
       "Check behavior through manual testing, automation, and research. Treat test results as evidence to investigate.",
+  },
+  {
+    title: "Requirements & Systems Analysis",
+    short: "Understand the problem.",
+    description:
+      "Turn stakeholder conversations into requirements and a clearer picture of how the system should work.",
   },
   {
     title: "Project Coordination",
@@ -46,7 +46,18 @@ export const focusAreas = [
 
 export const skillGroups = [
   {
-    title: "Quality Engineering",
+    title: "Web Development",
+    skills: [
+      "Laravel",
+      "Vue.js",
+      "React.js",
+      "Frontend development",
+      "Full-stack development",
+      "Deployment",
+    ],
+  },
+  {
+    title: "QA Engineering",
     skills: [
       "Manual testing",
       "Test automation",
@@ -64,17 +75,6 @@ export const skillGroups = [
       "Project coordination",
       "Stakeholder communication",
       "Client communication",
-    ],
-  },
-  {
-    title: "Web Development",
-    skills: [
-      "Laravel",
-      "Vue.js",
-      "React.js",
-      "Frontend development",
-      "Full-stack development",
-      "Deployment",
     ],
   },
   {

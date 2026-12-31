@@ -2,7 +2,7 @@
 
 ## Design Read
 
-Reading this as: Personal software engineering, systems analysis, and quality engineering portfolio for hiring managers, engineering leads, and clients, in a sculptural multi-edition editorial design language, dial `ENERGY 3 / RHYTHM 3 / MOTION 2`.
+Reading this as: Personal portfolio of a software engineer focused on web development and QA engineering, for hiring managers, engineering leads, and clients, in a sculptural multi-edition editorial design language, dial `ENERGY 3 / RHYTHM 3 / MOTION 2`.
 
 - **Dial**: `ENERGY 3 / RHYTHM 3 / MOTION 2`
 - **Identity Motif**: Numbered archival specification ledger (`01` to `06`) paired with edition-specific architectural plates (Editorial Arch, Stark Precision Blueprint, and Camp Nou 1-2-1 Tactical Pitch).
@@ -35,7 +35,7 @@ Each edition stays within 2 to 3 core colors plus 1 deliberate accent, verified 
    - Secondary structural tones: Heritage Blau `#143b7d` and Grana `#8c113b` (confined to the 3px top stadium ribbon, tactical pitch markers, and closing band)
    - Muted text: `#aab8d6` (9.44:1 on base)
    - Accent: Crest champagne gold `#edc132` (11.00:1 on base; `#101524` on gold at 10.63:1)
-   - Voice: Athletic display headlines paired with heritage italic serif accents, frameless 1-2-1 Cruyff Diamond pitch diagram, and integrated *Cant del Barça* audio strip.
+   - Voice: Athletic display headlines paired with heritage italic serif accents, frameless 1-2-1 Cruyff Diamond pitch diagram, and integrated *Cant del Barça* audio strip that stays silent until Play is pressed.
 
 ## Written Rationale (R-31 & Purpose-Gate Decisions)
 
@@ -47,4 +47,7 @@ Each edition stays within 2 to 3 core colors plus 1 deliberate accent, verified 
 - **Glassmorphism (R-10)**: Backdrop blur is applied solely to the sticky `.site-header` so scrolling content softens cleanly beneath navigation.
 - **Shadows & Glow (R-12, R-13)**: Cards sit flat on the ground plane; shadow is reserved for the floating theme popover and mobile navigation dialog to mark overlay elevation, and subtle glow is confined solely to the SVG Arc Reactor core in Iron Man edition.
 - **Section Rhythm & Hierarchy (R-05, R-14)**: Every section uses a distinct layout tailored to its content: sculptural Hero masthead, sticky-left + numbered-row Focus list, flagship wide row + catalogue Selected Work, 2-column tabbed Research band, 3-column CV ledger Experience, horizontal specification table Skills, and high-contrast Contact band.
+- **Text Size**: Readable copy, labels, and metadata are at least `12px`; only text inside the abstract concept diagrams drops to `11px`.
+- **Mobile Hero**: Below `680px` the focus summary is hidden because the full Focus section follows directly, and the portrait plate is hidden until a real photo is set.
+- **Navigation Links**: Internal links use plain `<a>` elements. `next/link` in `vinext 1.0.0-beta.5` throws in the production bundle and blocks navigation.
 - **Motion (R-19)**: Scroll reveals run once below the fold (`520ms`), the Iron Man Arc Reactor executes a single `1.8s` calibration lock on mount (no endless loops), `TypedDescriptor` provides an explicit pause button, and the Barcelona equalizer animates only during active audio playback beside its Pause button.

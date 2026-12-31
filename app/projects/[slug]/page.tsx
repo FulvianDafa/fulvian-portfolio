@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import { projects } from "@/lib/portfolio/projects";
@@ -30,9 +29,9 @@ export default async function ProjectPage({ params }: Props) {
     <>
       <Header />
       <main id="main" className="case-study container" tabIndex={-1}>
-        <Link href="/#projects" className="back-link">
+        <a href="/#projects" className="back-link">
           <ArrowLeft size={16} aria-hidden="true" /> Back to selected work
-        </Link>
+        </a>
         <header className="case-header">
           <p className="eyebrow accent">
             CASE STUDY / {project.id} / {project.category}
@@ -109,7 +108,7 @@ export default async function ProjectPage({ params }: Props) {
               <p className="eyebrow">04 / APPROACH</p>
               <h2>From requirements to validation.</h2>
               <p>{project.approach}</p>
-              {project.id === "04" && (
+              {project.slug === "self-healing-selenium" && (
                 <p>
                   Similarity weights: text 50%, locator 30%, position 20%.
                   Acceptance threshold: 0.50. Text scoring combines Levenshtein
@@ -131,7 +130,7 @@ export default async function ProjectPage({ params }: Props) {
               <p className="eyebrow">06 / OUTCOME</p>
               <h2>What the evidence shows.</h2>
               <p>{project.outcome}</p>
-              {project.id === "04" && (
+              {project.slug === "self-healing-selenium" && (
                 <>
                   <p>
                     HSR = accepted recoveries / healing attempts (96 / 104). FPR
@@ -142,9 +141,9 @@ export default async function ProjectPage({ params }: Props) {
                     Mean healing time: 11.77 s; median: 5.80 s. Practitioner
                     validation: 92.50% from two QA reviewers.
                   </p>
-                  <Link href="/#research" className="text-link">
+                  <a href="/#research" className="text-link">
                     Read the research spotlight
-                  </Link>
+                  </a>
                 </>
               )}
             </section>
@@ -171,7 +170,7 @@ export default async function ProjectPage({ params }: Props) {
                   <strong>Roadmap:</strong> {project.roadmap}
                 </p>
               )}
-              {project.id === "04" && (
+              {project.slug === "self-healing-selenium" && (
                 <p>
                   Similar attributes, text-free elements, hidden controls, and
                   overlays can cause incorrect selection. Anti-bot protections
@@ -183,16 +182,16 @@ export default async function ProjectPage({ params }: Props) {
           </div>
         </div>
         <nav className="case-pagination" aria-label="More projects">
-          <Link href="/#projects">
+          <a href="/#projects">
             <ArrowLeft size={17} aria-hidden="true" /> All case studies
-          </Link>
-          <Link href={`/projects/${next.slug}`}>
+          </a>
+          <a href={`/projects/${next.slug}`}>
             <span>
               <small>Next study</small>
               {next.title}
             </span>
             <ArrowRight size={19} aria-hidden="true" />
-          </Link>
+          </a>
         </nav>
       </main>
       <Footer />

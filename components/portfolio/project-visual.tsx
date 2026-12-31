@@ -17,12 +17,12 @@ export function ProjectVisual({ project }: { project: Project }) {
       </figure>
     );
   return (
-    <div className={`project-visual visual-${project.id}`} aria-hidden="true">
+    <div className={`project-visual visual-${project.slug}`} aria-hidden="true">
       <div className="visual-meta">
         <span>STUDY / {project.id}</span>
         <span>CONCEPT DIAGRAM</span>
       </div>
-      {project.id === "01" && (
+      {project.slug === "lims" && (
         <div className="lims-graphic">
           <span className="diagram-node">REQUIREMENTS</span>
           <span className="diagram-connector" />
@@ -36,7 +36,7 @@ export function ProjectVisual({ project }: { project: Project }) {
           </div>
         </div>
       )}
-      {project.id === "02" && (
+      {project.slug === "sapi-berkah-amanah" && (
         <div className="sapi-graphic">
           <span className="sapi-monogram">
             sba<span>↗</span>
@@ -49,7 +49,7 @@ export function ProjectVisual({ project }: { project: Project }) {
           <span className="sapi-caption">SAPI BERKAH AMANAH</span>
         </div>
       )}
-      {project.id === "03" && (
+      {project.slug === "digital-archive" && (
         <div className="archive-graphic">
           <span className="archive-sheet sheet-back" />
           <span className="archive-sheet sheet-middle" />
@@ -61,7 +61,7 @@ export function ProjectVisual({ project }: { project: Project }) {
           <span className="archive-caption">ORGANIZE. RETRIEVE.</span>
         </div>
       )}
-      {project.id === "04" && (
+      {project.slug === "self-healing-selenium" && (
         <div className="healing-graphic">
           <span className="healing-source">
             locator<span className="broken-path">×</span>

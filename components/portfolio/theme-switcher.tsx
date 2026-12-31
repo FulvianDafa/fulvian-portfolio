@@ -35,8 +35,8 @@ export function ThemeSwitcher() {
         <button
           type="button"
           className="theme-trigger"
-          aria-label={`Change theme (current: ${activeTheme.name})`}
         >
+          <span className="sr-only">Change theme</span>
           <ThemeSwatch swatches={activeTheme.swatches} />
           <span className="theme-trigger-label">{activeTheme.shortLabel}</span>
           <Palette size={14} className="theme-trigger-icon" aria-hidden="true" />

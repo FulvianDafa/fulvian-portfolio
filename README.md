@@ -20,6 +20,15 @@ pnpm build
 pnpm start
 ```
 
+Tes end-to-end memakai Playwright terhadap hasil build, jadi jalankan `pnpm build` lebih dulu:
+
+```sh
+pnpm exec playwright install chromium
+pnpm test:e2e
+```
+
+Tes yang sama berjalan otomatis di GitHub Actions (`.github/workflows/ci.yml`).
+
 `pnpm build` memakai script framework existing dan menghasilkan build Cloudflare Workers di `dist/`. `pnpm start` menjalankan build melalui Wrangler lokal; buka URL yang dicetak terminal. `dist/` bukan ekspor HTML statis biasa. Script `install:ci` merupakan helper lingkungan build asal.
 
 ## Struktur konten dan komponen
@@ -42,7 +51,7 @@ Empat studi kasus tersedia di `/projects/lims`, `/projects/sapi-berkah-amanah`, 
 
 Foto belum tersedia. Hero memakai komposisi geometris CSS tanpa gambar pengganti. Simpan foto asli ke `public/images/profile-portrait.png`, lalu isi `profile.portrait.src` dengan `/images/profile-portrait.png`. Lihat [PANDUAN-EDIT.md](PANDUAN-EDIT.md) untuk pengaturan posisi, skala, screenshot, dan kontak.
 
-Visual proyek saat ini adalah diagram CSS berlabel **CONCEPT DIAGRAM**, bukan screenshot produk. URL LinkedIn dan CV tetap kosong sampai data/aset valid tersedia. GitHub mengarah ke repository yang diberikan dalam brief. Angka riset, pengalaman, dan kontribusi bersumber dari konten repository sebelum redesign.
+Visual proyek saat ini adalah diagram CSS berlabel **CONCEPT DIAGRAM**, bukan screenshot produk. URL LinkedIn dan CV tetap kosong sampai data/aset valid tersedia. GitHub mengarah ke profil pemilik. Angka riset, pengalaman, dan kontribusi bersumber dari konten repository sebelum redesign.
 
 Konfigurasi framework, dependency aplikasi, Cloudflare, dan privacy/indexing dipertahankan. Implementasi ini tidak menjalankan commit, push, atau deployment publik.
 

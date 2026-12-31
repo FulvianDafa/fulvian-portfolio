@@ -424,7 +424,7 @@ svg {
 }
 .eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 400;
   letter-spacing: 0.1em;
   line-height: 1.6;
@@ -842,7 +842,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
 }
 .theme-option-title small {
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   color: var(--muted-foreground);
 }
@@ -850,7 +850,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
   color: var(--primary);
 }
 .theme-option-desc {
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   color: var(--muted-foreground);
   line-height: 1.4;
 }
@@ -931,7 +931,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
 .theme-stage-bar {
   border-top: 1px solid var(--header-border);
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
 }
 .stage-bar-ironman {
   background: #150d0f;
@@ -1007,7 +1007,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
   border: 1px solid var(--control-border);
   background: transparent;
   color: var(--foreground);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   letter-spacing: 0.05em;
   transition: border-color 160ms, color 160ms, background 160ms;
 }
@@ -1076,7 +1076,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
 .loader-kicker {
   margin: 0 0 10px;
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
 }
 .theme-loader-default .loader-kicker { color: #c7f36b; }
@@ -1151,7 +1151,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
 }
 .hero-section h1 {
   margin: 0;
-  font-size: clamp(3.9rem, 7.2vw, 7.1rem);
+  font-size: clamp(3.4rem, 5.6vw, 5.6rem);
   line-height: 0.95;
   font-weight: 600;
   letter-spacing: -0.06em;
@@ -1167,7 +1167,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
   margin-top: 22px;
   color: var(--primary);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8125rem;
   line-height: 1.6;
 }
 .descriptor-copy {
@@ -1296,7 +1296,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
   color: var(--portrait-caption);
 }
 .portrait-caption .eyebrow {
-  font-size: 0.5625rem;
+  font-size: 0.75rem;
 }
 
 .hero-focus {
@@ -1327,7 +1327,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
 }
 .hero-focus li > .eyebrow {
   color: var(--hero-index);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
 }
 .hero-footnote {
   display: flex;
@@ -1362,7 +1362,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
 .hero-edition-ironman h1 {
   text-transform: uppercase;
   letter-spacing: -0.03em;
-  font-size: clamp(3.8rem, 6.8vw, 6.6rem);
+  font-size: clamp(3.3rem, 5.6vw, 5.6rem);
 }
 .stark-blueprint-stage {
   display: grid;
@@ -1417,7 +1417,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
 }
 .stark-datum-strip dt {
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -1564,7 +1564,7 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
   display: grid;
   gap: 10px;
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   color: var(--muted-foreground);
 }
 .principles li::before {
@@ -1656,7 +1656,7 @@ html[data-theme="ironman"] .focus-thesis {
 }
 .filters button > span {
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
 }
 .filters button:hover {
   color: var(--foreground);
@@ -1675,7 +1675,7 @@ html[data-theme="ironman"] .focus-thesis {
   white-space: nowrap;
   font-family: var(--font-mono);
   color: var(--muted-foreground);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
 }
 .projects-empty {
   padding: 48px 24px;
@@ -1738,7 +1738,7 @@ html[data-theme="ironman"] .project-card {
   font-family: var(--font-mono);
   color: var(--muted-foreground);
   text-transform: uppercase;
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
 }
 .project-index {
@@ -1782,7 +1782,7 @@ html[data-theme="ironman"] .project-card {
   padding: 3px 9px;
   border-radius: 2px;
   color: var(--tag-fg);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   line-height: 1.5;
 }
 .case-link {
@@ -1833,44 +1833,44 @@ html[data-theme="ironman"] .project-card {
   justify-content: space-between;
   gap: 12px;
   color: #abb99a;
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.1em;
 }
 .lims-graphic {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 52px 22px 30px;
+  padding: 52px 8px 30px;
 }
 .diagram-node {
   display: grid;
   place-items: center;
-  padding: 9px 8px;
+  padding: 9px 6px;
   border: 1px solid #7a9154;
   background: #202a1b;
-  font-size: 0.5rem;
-  letter-spacing: 0.05em;
+  font-size: 0.6875rem;
   color: #ccdab9;
 }
 .diagram-center {
   display: grid;
   place-items: center;
-  width: 124px;
+  width: 86px;
   height: 110px;
   border: 1px solid #a9ca71;
   background: #29381c;
   color: var(--primary);
   font-size: 1.75rem;
   line-height: 1;
-  padding: 20px 10px;
+  padding: 20px 8px;
 }
 .diagram-center > span {
-  font-size: 0.375rem;
+  text-align: center;
+  font-size: 0.6875rem;
   letter-spacing: 0.08em;
   color: #c2d4a8;
 }
 .diagram-connector {
-  width: 22px;
+  width: 10px;
   height: 1px;
   background: #7a9154;
 }
@@ -1878,11 +1878,11 @@ html[data-theme="ironman"] .project-card {
   display: grid;
   gap: 10px;
 }
-.visual-02 {
+.visual-sapi-berkah-amanah {
   background-color: #24291f;
   background-image: none;
 }
-.visual-02::before {
+.visual-sapi-berkah-amanah::before {
   content: "";
   position: absolute;
   width: 260px;
@@ -1915,7 +1915,7 @@ html[data-theme="ironman"] .project-card {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 0.5rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.12em;
 }
 .sapi-flow i {
@@ -1924,12 +1924,12 @@ html[data-theme="ironman"] .project-card {
   background: #a9b77d;
 }
 .sapi-caption {
-  font-size: 0.5rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.22em;
   color: #aab894;
   margin-top: 10px;
 }
-.visual-03 {
+.visual-digital-archive {
   background-color: #252620;
   background-image: none;
 }
@@ -1962,7 +1962,7 @@ html[data-theme="ironman"] .project-card {
 }
 .archive-label {
   display: block;
-  font-size: 0.5rem;
+  font-size: 0.6875rem;
   color: #e0d8bf;
   letter-spacing: 0.1em;
 }
@@ -1988,16 +1988,16 @@ html[data-theme="ironman"] .project-card {
   inset: auto 0 12px;
   text-align: center;
   color: #bbb69e;
-  font-size: 0.5rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.18em;
 }
-.visual-04 {
+.visual-self-healing-selenium {
   background-color: #212228;
   background-image:
     linear-gradient(#b0a8c810 1px, transparent 1px),
     linear-gradient(90deg, #b0a8c810 1px, transparent 1px);
 }
-.visual-04 .visual-meta {
+.visual-self-healing-selenium .visual-meta {
   color: #b7b1c5;
 }
 .healing-graphic {
@@ -2026,7 +2026,7 @@ html[data-theme="ironman"] .project-card {
   background: #2d2d38;
 }
 .healing-matcher > span {
-  font-size: 0.5rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.08em;
 }
 .healing-matcher > div {
@@ -2047,13 +2047,13 @@ html[data-theme="ironman"] .project-card {
 .healing-matcher i:nth-child(4) { height: 55%; }
 .healing-matcher i:nth-child(5) { height: 30%; }
 .healing-matcher strong {
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   font-weight: 400;
 }
 .healing-caption {
   position: absolute;
   bottom: 14px;
-  font-size: 0.5rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.12em;
 }
 
@@ -2069,25 +2069,25 @@ html[data-theme="light"] .diagram-node { border-color: #799265; background: #f7f
 html[data-theme="light"] .diagram-center { border-color: #275816; background: #dce7cf; color: #1e4610; }
 html[data-theme="light"] .diagram-center > span { color: #335227; }
 html[data-theme="light"] .diagram-connector { background: #799265; }
-html[data-theme="light"] .visual-02 { background-color: #eceae0; background-image: none; }
-html[data-theme="light"] .visual-02::before { border-color: #556b442b; }
+html[data-theme="light"] .visual-sapi-berkah-amanah { background-color: #eceae0; background-image: none; }
+html[data-theme="light"] .visual-sapi-berkah-amanah::before { border-color: #556b442b; }
 html[data-theme="light"] .sapi-graphic { color: #24341b; }
 html[data-theme="light"] .sapi-flow i { background: #6b7f5b; }
 html[data-theme="light"] .sapi-caption { color: #4c5b42; }
-html[data-theme="light"] .visual-03 { background-color: #ebe7da; background-image: none; }
+html[data-theme="light"] .visual-digital-archive { background-color: #ebe7da; background-image: none; }
 html[data-theme="light"] .archive-sheet { border-color: #ada58a; background: #f4f1e6; }
 html[data-theme="light"] .sheet-back { background: #e7e3d4; }
 html[data-theme="light"] .sheet-front { background: #fbfaf4; }
 html[data-theme="light"] .archive-label,
 html[data-theme="light"] .archive-plus { color: #3b3729; }
 html[data-theme="light"] .archive-caption { color: #595442; }
-html[data-theme="light"] .visual-04 {
+html[data-theme="light"] .visual-self-healing-selenium {
   background-color: #eae9f0;
   background-image:
     linear-gradient(#4d446e12 1px, transparent 1px),
     linear-gradient(90deg, #4d446e12 1px, transparent 1px);
 }
-html[data-theme="light"] .visual-04 .visual-meta { color: #524a69; }
+html[data-theme="light"] .visual-self-healing-selenium .visual-meta { color: #524a69; }
 html[data-theme="light"] .healing-graphic { color: #2c263d; }
 html[data-theme="light"] .broken-path { color: #b42318; }
 html[data-theme="light"] .healing-matcher { border-color: #948ab0; background: #f8f7fc; }
@@ -2105,25 +2105,25 @@ html[data-theme="ironman"] .diagram-node { border-color: #7d4247; background: #2
 html[data-theme="ironman"] .diagram-center { border-color: #f0c25b; background: #301519; color: #f0c25b; }
 html[data-theme="ironman"] .diagram-center > span { color: #e8cfa0; }
 html[data-theme="ironman"] .diagram-connector { background: #994a50; }
-html[data-theme="ironman"] .visual-02 { background-color: #201215; background-image: none; }
-html[data-theme="ironman"] .visual-02::before { border-color: #f0c25b29; }
+html[data-theme="ironman"] .visual-sapi-berkah-amanah { background-color: #201215; background-image: none; }
+html[data-theme="ironman"] .visual-sapi-berkah-amanah::before { border-color: #f0c25b29; }
 html[data-theme="ironman"] .sapi-graphic { color: #f3dbb0; }
 html[data-theme="ironman"] .sapi-flow i { background: #f0c25b; }
 html[data-theme="ironman"] .sapi-caption { color: #ccb2aa; }
-html[data-theme="ironman"] .visual-03 { background-color: #1f1214; background-image: none; }
+html[data-theme="ironman"] .visual-digital-archive { background-color: #1f1214; background-image: none; }
 html[data-theme="ironman"] .archive-sheet { border-color: #7a4347; background: #2b171a; }
 html[data-theme="ironman"] .sheet-back { background: #231316; }
 html[data-theme="ironman"] .sheet-front { border-color: #c79a44; background: #361b1f; }
 html[data-theme="ironman"] .archive-label,
 html[data-theme="ironman"] .archive-plus { color: #f2cf83; }
 html[data-theme="ironman"] .archive-caption { color: #c7b0a9; }
-html[data-theme="ironman"] .visual-04 {
+html[data-theme="ironman"] .visual-self-healing-selenium {
   background-color: #181115;
   background-image:
     linear-gradient(#f0c25b0d 1px, transparent 1px),
     linear-gradient(90deg, #f0c25b0d 1px, transparent 1px);
 }
-html[data-theme="ironman"] .visual-04 .visual-meta { color: #cfc0ba; }
+html[data-theme="ironman"] .visual-self-healing-selenium .visual-meta { color: #cfc0ba; }
 html[data-theme="ironman"] .healing-graphic { color: #efe5e0; }
 html[data-theme="ironman"] .healing-matcher { border-color: #8f4f55; background: #231519; }
 html[data-theme="ironman"] .healing-matcher i { background: #69383d; }
@@ -2140,25 +2140,25 @@ html[data-theme="barcelona"] .diagram-node { border-color: #365391; background: 
 html[data-theme="barcelona"] .diagram-center { border-color: #edc132; background: #182b57; color: #edc132; }
 html[data-theme="barcelona"] .diagram-center > span { color: #f2de9b; }
 html[data-theme="barcelona"] .diagram-connector { background: #edc13280; }
-html[data-theme="barcelona"] .visual-02 { background-color: #121f3f; background-image: none; }
-html[data-theme="barcelona"] .visual-02::before { border-color: #edc1322e; }
+html[data-theme="barcelona"] .visual-sapi-berkah-amanah { background-color: #121f3f; background-image: none; }
+html[data-theme="barcelona"] .visual-sapi-berkah-amanah::before { border-color: #edc1322e; }
 html[data-theme="barcelona"] .sapi-graphic { color: #f3de96; }
 html[data-theme="barcelona"] .sapi-flow i { background: #edc132; }
 html[data-theme="barcelona"] .sapi-caption { color: #b2c2e3; }
-html[data-theme="barcelona"] .visual-03 { background-color: #121d3b; background-image: none; }
+html[data-theme="barcelona"] .visual-digital-archive { background-color: #121d3b; background-image: none; }
 html[data-theme="barcelona"] .archive-sheet { border-color: #38528c; background: #182852; }
 html[data-theme="barcelona"] .sheet-back { border-color: #781739; background: #3b1024; }
 html[data-theme="barcelona"] .sheet-front { border-color: #edc13288; background: #1d3163; }
 html[data-theme="barcelona"] .archive-label,
 html[data-theme="barcelona"] .archive-plus { color: #f2d572; }
 html[data-theme="barcelona"] .archive-caption { color: #aebee0; }
-html[data-theme="barcelona"] .visual-04 {
+html[data-theme="barcelona"] .visual-self-healing-selenium {
   background-color: #131933;
   background-image:
     linear-gradient(#edc1320d 1px, transparent 1px),
     linear-gradient(90deg, #edc1320d 1px, transparent 1px);
 }
-html[data-theme="barcelona"] .visual-04 .visual-meta { color: #b8c4e0; }
+html[data-theme="barcelona"] .visual-self-healing-selenium .visual-meta { color: #b8c4e0; }
 html[data-theme="barcelona"] .healing-graphic { color: #e4eaf7; }
 html[data-theme="barcelona"] .healing-matcher { border-color: #8c113b; background: #192245; }
 html[data-theme="barcelona"] .healing-matcher i { background: #324b85; }
@@ -2302,7 +2302,7 @@ html[data-theme="barcelona"] .healing-matcher i:nth-child(3) { background: #edc1
   background: var(--primary);
   color: var(--primary-foreground);
   border-radius: 2px;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 500;
 }
 .weight-chart > div:nth-child(2) {
@@ -2529,7 +2529,7 @@ html[data-theme="ironman"] .skill-items li {
 }
 .contact-links a > span {
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--contact-muted);
@@ -2623,7 +2623,7 @@ html[data-theme="ironman"] .skill-items li {
 .case-meta dt {
   color: var(--muted-foreground);
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   margin-bottom: 6px;
 }
 .case-meta dd {
@@ -2741,7 +2741,7 @@ html[data-theme="ironman"] .skill-items li {
   display: block;
   color: var(--muted-foreground);
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   margin-bottom: 4px;
 }
 .not-found {
@@ -2978,14 +2978,19 @@ html[data-theme="ironman"] .skill-items li {
   .hero-section h1 {
     font-size: clamp(3.3rem, 15vw, 4.8rem);
   }
+  .hero-edition-ironman h1 {
+    font-size: clamp(2.4rem, 12.4vw, 4.8rem);
+  }
   .portrait-stage {
     height: 224px;
   }
   .portrait-plane {
     inset: 0;
   }
-  .hero-focus ol {
-    grid-template-columns: 1fr;
+  /* The focus section follows directly, so skip the summary and empty plate. */
+  .hero-focus,
+  .portrait-stage.is-empty {
+    display: none;
   }
   .hero-footnote p span {
     display: block;
