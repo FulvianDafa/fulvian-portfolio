@@ -37,6 +37,7 @@ Tes yang sama berjalan otomatis di GitHub Actions (`.github/workflows/ci.yml`).
 | --- | --- |
 | `app/page.tsx` | Komposisi beranda |
 | `components/portfolio/` | Header, hero, professional focus, work/filter, riset, pengalaman, skills, kontak, visual proyek, dan heading bersama |
+| `editions/` | Beranda khusus Iron Man dan Barcelona; diunduh hanya saat temanya dipilih |
 | `lib/portfolio/projects.ts` | Empat proyek, slug, peran, kontribusi, pendekatan, hasil, status, teknologi, dan preview opsional |
 | `lib/portfolio/profile.ts` | Identitas, kontak, foto/CV/LinkedIn opsional, domain kerja, dan skills |
 | `lib/portfolio/types.ts` | Tipe data proyek |

@@ -6,11 +6,12 @@ import { Research } from "@/components/portfolio/research";
 import { Experience } from "@/components/portfolio/experience";
 import { Skills } from "@/components/portfolio/skills";
 import { Contact, Footer } from "@/components/portfolio/contact";
+import { EditionSwitch } from "@/editions/edition-switch";
 import { PortfolioMotion } from "@/components/portfolio/motion";
 
 export default function Home() {
   return (
-    <>
+    <EditionSwitch>
       <Header home />
       <PortfolioMotion>
         <Hero />
@@ -22,6 +23,6 @@ export default function Home() {
         <Contact />
       </PortfolioMotion>
       <Footer />
-    </>
+    </EditionSwitch>
   );
 }

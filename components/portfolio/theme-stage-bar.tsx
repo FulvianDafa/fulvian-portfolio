@@ -1,14 +1,13 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { Pause, Play, Volume2, VolumeX } from "lucide-react";
+import { Play, Square, Volume2, VolumeX } from "lucide-react";
 import { portfolioAudio } from "@/lib/portfolio/theme-audio";
 import { usePortfolioTheme } from "./theme-provider";
 
 const serverAudioSnapshot = {
   playing: false,
   muted: false,
-  lyric: "Cant del Barça: Ready",
 };
 
 let cachedSnapshot = serverAudioSnapshot;
@@ -16,8 +15,7 @@ function getStableAudioSnapshot() {
   const next = portfolioAudio.getState();
   if (
     cachedSnapshot.playing === next.playing &&
-    cachedSnapshot.muted === next.muted &&
-    cachedSnapshot.lyric === next.lyric
+    cachedSnapshot.muted === next.muted
   ) {
     return cachedSnapshot;
   }
@@ -52,7 +50,7 @@ export function ThemeStageBar() {
             <button
               type="button"
               className="stage-audio-btn"
-              onClick={() => portfolioAudio.toggleMute(theme)}
+              onClick={() => portfolioAudio.toggleMute()}
             >
               {audio.muted ? (
                 <VolumeX size={13} aria-hidden="true" />
@@ -93,18 +91,18 @@ export function ThemeStageBar() {
               <span />
               <span />
             </div>
-            <span className="barca-lyric">{audio.lyric}</span>
+            <span className="barca-lyric">Cant del Barça</span>
             <button
               type="button"
               className="stage-audio-btn barca-play-btn"
               onClick={() => portfolioAudio.toggleBarcaAnthem()}
             >
               {audio.playing ? (
-                <Pause size={12} aria-hidden="true" />
+                <Square size={12} aria-hidden="true" />
               ) : (
                 <Play size={12} aria-hidden="true" />
               )}
-              <span>{audio.playing ? "Pause Anthem" : "Play Anthem"}</span>
+              <span>{audio.playing ? "Stop Anthem" : "Play Anthem"}</span>
             </button>
           </div>
         </div>

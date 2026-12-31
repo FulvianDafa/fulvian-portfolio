@@ -19,6 +19,8 @@ import {
   type PortfolioTheme,
   type PortfolioThemeId,
 } from "@/lib/portfolio/themes";
+import { preloadEdition } from "@/editions/loaders";
+import { AnthemPlayer } from "./anthem-player";
 import { ThemeTransitionOverlay } from "./theme-transition";
 
 const THEME_CHANGE_EVENT = "fulvian-theme-change";
@@ -130,6 +132,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
       // The Barcelona anthem only starts from its own play button.
       portfolioAudio.stopBarcaAnthem();
       portfolioAudio.playTransitionSfx(next);
+      preloadEdition(next);
 
       const reduced =
         typeof window !== "undefined" &&
@@ -173,6 +176,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   return (
     <ThemeContext.Provider value={value}>
       {children}
+      <AnthemPlayer />
       <ThemeTransitionOverlay
         target={transitionTarget}
         phase={transitionPhase}

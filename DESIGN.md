@@ -35,7 +35,15 @@ Each edition stays within 2 to 3 core colors plus 1 deliberate accent, verified 
    - Secondary structural tones: Heritage Blau `#143b7d` and Grana `#8c113b` (confined to the 3px top stadium ribbon, tactical pitch markers, and closing band)
    - Muted text: `#aab8d6` (9.44:1 on base)
    - Accent: Crest champagne gold `#edc132` (11.00:1 on base; `#101524` on gold at 10.63:1)
-   - Voice: Athletic display headlines paired with heritage italic serif accents, frameless 1-2-1 Cruyff Diamond pitch diagram, and integrated *Cant del Barça* audio strip that stays silent until Play is pressed.
+   - Voice: Athletic display headlines paired with heritage italic serif accents, frameless 1-2-1 Cruyff Diamond pitch diagram, and integrated *Cant del Barça* audio control that stays silent until Play is pressed.
+
+## Editions as Separate Experiences
+
+`default` and `light` share the professional page and are the versions to send to recruiters. On the home page, `ironman` and `barcelona` are separate apps in `editions/`, each with its own layout, cards, interactions, CSS, and font. They download only when chosen, and read the same facts from `lib/portfolio/`. Case study pages stay on the shared layout with the edition palette described above.
+
+- **Iron Man** (`editions/ironman/`): hot-rod red, gold, and ice in Saira. A WebGL point-cloud reactor separates into four layers on scroll, one per focus area. Projects sit on armor plates, and a small lab runs a simplified version of the healing algorithm.
+- **Barcelona** (`editions/barcelona/`): shirt stripes, grass green, and ticket yellow in Archivo. Skills form a line-up that changes shape, projects are match tickets, research results fill 104 seats, roles are player cards, and a penalty game is there for fun. Play opens the club's official anthem video from YouTube in a small player, and the hero stripes bounce until it is stopped.
+- **Limits**: no endless animation (the reactor draws only when something changes), full reduced-motion layouts, keyboard access to every control, and a visible fan-made notice.
 
 ## Written Rationale (R-31 & Purpose-Gate Decisions)
 
