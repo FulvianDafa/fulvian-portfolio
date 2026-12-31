@@ -19,6 +19,9 @@ test("home states the target role and leads with the research", async ({
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     /Software\s*engineer\./,
   );
+  await expect(page.locator(".hero-section .edition-folio")).toContainText(
+    "WEB DEVELOPMENT & QA ENGINEERING",
+  );
   await expect(page.locator(".project-card h3").first()).toHaveText(
     "Self-Healing Selenium Research",
   );

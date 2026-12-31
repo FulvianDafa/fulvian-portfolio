@@ -19,13 +19,13 @@ export const profile = {
 
 export const focusAreas = [
   {
-    title: "Software Development",
+    title: "Web Development",
     short: "Build with purpose.",
     description:
       "Translate requirements into usable interfaces and web systems, with contributions grounded in each project’s scope.",
   },
   {
-    title: "Quality Engineering",
+    title: "QA Engineering",
     short: "Question. Test. Refine.",
     description:
       "Check behavior through manual testing, automation, and research. Treat test results as evidence to investigate.",
@@ -57,7 +57,7 @@ export const skillGroups = [
     ],
   },
   {
-    title: "Quality Engineering",
+    title: "QA Engineering",
     skills: [
       "Manual testing",
       "Test automation",

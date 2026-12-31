@@ -53,7 +53,7 @@ function IronManBlueprintHero() {
       <div className="container">
         <div className="edition-folio">
           <span className="eyebrow">
-            SPECIFICATION 03 / SOFTWARE ENGINEERING
+            SPECIFICATION 03 / WEB DEVELOPMENT &amp; QA ENGINEERING
           </span>
           <span className="eyebrow hero-edition">{profile.university}</span>
         </div>
@@ -68,9 +68,9 @@ function IronManBlueprintHero() {
             </h1>
             <TypedDescriptor />
             <p className="hero-description">
-              I build web apps with Laravel, Vue.js, and React, from requirements
-              to deployment. My research project is a Java wrapper that repairs
-              broken Selenium locators, evaluated across 23 systems.
+              I build web apps with Laravel, Vue.js, and React. I also test
+              software by hand and with Playwright, Katalon Studio, and
+              Selenium, including research evaluated across 23 systems.
             </p>
             <div className="hero-actions">
               <a href="#projects" className="button primary">
@@ -239,9 +239,9 @@ function BarcelonaMatchdayHero() {
             </h1>
             <TypedDescriptor />
             <p className="hero-description">
-              I build web apps with Laravel, Vue.js, and React, from requirements
-              to deployment. My research project is a Java wrapper that repairs
-              broken Selenium locators, evaluated across 23 systems.
+              I build web apps with Laravel, Vue.js, and React. I also test
+              software by hand and with Playwright, Katalon Studio, and
+              Selenium, including research evaluated across 23 systems.
             </p>
             <div className="hero-actions">
               <a href="#projects" className="button primary">
@@ -338,7 +338,7 @@ function BarcelonaMatchdayHero() {
               </a>
               <a href="#focus" className="pitch-node node-left">
                 <span className="pitch-shirt blau">02</span>
-                <strong>Quality Engineering</strong>
+                <strong>QA Engineering</strong>
               </a>
               <a href="#focus" className="pitch-node node-right">
                 <span className="pitch-shirt grana">03</span>
@@ -346,7 +346,7 @@ function BarcelonaMatchdayHero() {
               </a>
               <a href="#focus" className="pitch-node node-pivot">
                 <span className="pitch-shirt gold">01</span>
-                <strong>Software Development</strong>
+                <strong>Web Development</strong>
               </a>
             </div>
             <div className="barca-pitch-caption">
@@ -378,7 +378,7 @@ export function Hero() {
       <div className="container">
         <div className="edition-folio" data-reveal>
           <span className="eyebrow">
-            SOFTWARE ENGINEERING
+            WEB DEVELOPMENT &amp; QA ENGINEERING
           </span>
           <span className="eyebrow hero-edition">
             {theme === "light"
@@ -401,9 +401,9 @@ export function Hero() {
             </h1>
             <TypedDescriptor />
             <p className="hero-description" data-reveal data-reveal-delay="1">
-              I build web apps with Laravel, Vue.js, and React, from requirements
-              to deployment. My research project is a Java wrapper that repairs
-              broken Selenium locators, evaluated across 23 systems.
+              I build web apps with Laravel, Vue.js, and React. I also test
+              software by hand and with Playwright, Katalon Studio, and
+              Selenium, including research evaluated across 23 systems.
             </p>
             <div className="hero-actions" data-reveal data-reveal-delay="2">
               <a href="#projects" className="button primary">

@@ -18,8 +18,8 @@ const themeInitScript = `
 `;
 
 export const metadata: Metadata = {
-  title: "Fulvian: Software Engineer",
-  description: "Portfolio of Mochammad Fulvian Dafa Pranaja, a software engineer: web apps in Laravel, Vue.js, and React, self-healing Selenium research, and four case studies.",
+  title: "Fulvian: Software Engineer, Web Development & QA",
+  description: "Portfolio of Mochammad Fulvian Dafa Pranaja, a software engineer focused on web development and QA engineering, with four case studies and self-healing Selenium research.",
   robots: { index: false, follow: false },
   icons: {
     icon: "/favicon.svg",
