@@ -4,28 +4,12 @@ import { useState } from "react";
 import { filters, projects } from "@/lib/portfolio/projects";
 import { ProjectVisual } from "./project-visual";
 import { SectionHeading } from "./section-heading";
-import { usePortfolioTheme } from "./theme-provider";
 
 export function Projects() {
-  const { theme } = usePortfolioTheme();
   const [filter, setFilter] = useState<string>("All");
   const visible = projects.filter(
     (project) => filter === "All" || project.disciplines.includes(filter),
   );
-
-  const sectionLabel =
-    theme === "ironman"
-      ? "ENGINEERING DOSSIERS"
-      : theme === "barcelona"
-        ? "MATCHDAY REPORTS"
-        : "SELECTED WORK";
-
-  const ctaLabel =
-    theme === "ironman"
-      ? "Inspect Dossier"
-      : theme === "barcelona"
-        ? "Read Match Report"
-        : "Read Case Study";
 
   return (
     <section
@@ -35,7 +19,7 @@ export function Projects() {
     >
       <SectionHeading
         number="02"
-        label={sectionLabel}
+        label="SELECTED WORK"
         id="projects-title"
         description="Each case study covers the problem, what I did, and the result."
       >
@@ -104,13 +88,7 @@ export function Projects() {
                 <ProjectVisual project={project} />
                 <div className="project-content">
                   <p className="category-label">
-                    <span>
-                      {isFlagship && theme === "ironman"
-                        ? `PRIMARY DOSSIER · ${project.category}`
-                        : isFlagship && theme === "barcelona"
-                          ? `FEATURED FIXTURE · ${project.category}`
-                          : project.category}
-                    </span>
+                    <span>{project.category}</span>
                     <span className="project-index">{project.id}</span>
                   </p>
                   <h3>
@@ -134,7 +112,7 @@ export function Projects() {
                     href={`/projects/${project.slug}`}
                   >
                     <span>
-                      {ctaLabel}
+                      Read Case Study
                       <span className="sr-only">: {project.title}</span>
                     </span>
                     <span className="case-code eyebrow" aria-hidden="true">

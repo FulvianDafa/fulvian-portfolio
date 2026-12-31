@@ -1351,187 +1351,6 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
   color: var(--muted-foreground);
 }
 
-/* Hero Edition 03: Iron Man Aerospace Blueprint (open, single-plane, finite calibration). */
-.stark-hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  align-items: center;
-  gap: 56px;
-  padding-block: 46px 40px;
-}
-.hero-edition-ironman h1 {
-  text-transform: uppercase;
-  letter-spacing: -0.03em;
-  font-size: clamp(3.3rem, 5.6vw, 5.6rem);
-}
-.stark-blueprint-stage {
-  display: grid;
-  justify-items: center;
-  gap: 16px;
-  padding: 24px 0;
-  border-left: 1px solid var(--line-medium);
-}
-.stark-reactor-svg {
-  width: min(286px, 100%);
-  height: auto;
-}
-.stark-ring-coils {
-  transform-origin: center;
-  animation: stark-calibrate 1800ms var(--motion-ease) both;
-}
-.stark-ring-outer {
-  transform-origin: center;
-  animation: stark-calibrate-rev 2100ms var(--motion-ease) both;
-}
-@keyframes stark-calibrate {
-  from { transform: rotate(-32deg); opacity: 0.4; }
-  to { transform: rotate(0deg); opacity: 1; }
-}
-@keyframes stark-calibrate-rev {
-  from { transform: rotate(24deg); opacity: 0.35; }
-  to { transform: rotate(0deg); opacity: 1; }
-}
-.stark-plate-caption {
-  display: flex;
-  justify-content: space-between;
-  width: min(286px, 100%);
-  padding-top: 12px;
-  border-top: 1px solid var(--line-subtle);
-  color: var(--muted-foreground);
-}
-.stark-datum-strip {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: 0;
-  border-block: 1px solid var(--line-medium);
-}
-.stark-datum-strip > div {
-  padding: 20px 22px;
-  border-right: 1px solid var(--line-subtle);
-}
-.stark-datum-strip > div:first-child {
-  padding-left: 0;
-}
-.stark-datum-strip > div:last-child {
-  border-right: 0;
-}
-.stark-datum-strip dt {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted-foreground);
-  margin-bottom: 6px;
-}
-.stark-datum-strip dd {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: 1.75rem;
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  color: var(--primary);
-  font-variant-numeric: tabular-nums;
-}
-
-/* Hero Edition 04: FC Barcelona Matchday Editorial Spread + Frameless Pitch. */
-.barca-editorial-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  align-items: center;
-  gap: 52px;
-  padding-block: 44px 24px;
-}
-.barca-squad-line {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-bottom: 22px;
-}
-.barca-number-mark {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 2.5rem;
-  line-height: 1;
-  color: var(--primary);
-  padding-right: 16px;
-  border-right: 1px solid var(--line-strong);
-}
-.barca-squad-line .hero-greeting {
-  margin: 0;
-}
-.barca-uni {
-  margin: 2px 0 0;
-  color: var(--muted-foreground);
-}
-.barca-tactical-stage {
-  display: grid;
-  gap: 12px;
-}
-.barca-pitch-plane {
-  position: relative;
-  min-height: 368px;
-  background: #0d1830;
-  border: 1px solid var(--line-medium);
-  border-radius: 4px;
-  overflow: hidden;
-}
-.barca-pitch-svg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-.pitch-node {
-  position: absolute;
-  transform: translate(-50%, -50%);
-  display: grid;
-  justify-items: center;
-  gap: 5px;
-  min-width: 44px;
-  min-height: 44px;
-  padding: 6px 10px;
-  text-align: center;
-  transition: transform 180ms;
-}
-.pitch-node:hover {
-  transform: translate(-50%, -53%);
-}
-.pitch-node:hover strong {
-  color: var(--primary);
-}
-.node-striker { top: 21%; left: 50%; }
-.node-left { top: 50%; left: 22%; }
-.node-right { top: 50%; left: 78%; }
-.node-pivot { top: 79%; left: 50%; }
-
-.pitch-shirt {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 700;
-  border: 1.5px solid #edc132;
-}
-.pitch-shirt.blau { background: #143b7d; color: #ffffff; }
-.pitch-shirt.grana { background: #8c113b; color: #ffffff; }
-.pitch-shirt.gold { background: #edc132; color: #101524; }
-.pitch-node strong {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--foreground);
-  transition: color 160ms;
-}
-.barca-pitch-caption {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  color: var(--muted-foreground);
-}
-
 /* Section 01: Focus (Asymmetric sticky thesis + numbered editorial rows, RHYTHM 3). */
 .focus-section {
   padding-block: 88px 96px;
@@ -2815,8 +2634,6 @@ html[data-theme="ironman"] .skill-items li {
   .portrait-stage {
     height: 420px;
   }
-  .stark-hero-grid,
-  .barca-editorial-grid,
   .focus-layout,
   .research-layout,
   .contact-layout {
@@ -2848,31 +2665,11 @@ html[data-theme="ironman"] .skill-items li {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0 24px;
   }
-  .stark-hero-grid,
-  .barca-editorial-grid,
   .focus-layout,
   .research-layout,
   .contact-layout,
   .case-layout {
     grid-template-columns: 1fr;
-  }
-  .stark-blueprint-stage {
-    border-left: 0;
-    border-top: 1px solid var(--line-subtle);
-    padding-top: 28px;
-  }
-  .stark-datum-strip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .stark-datum-strip > div:nth-child(2) {
-    border-right: 0;
-  }
-  .stark-datum-strip > div:nth-child(3) {
-    padding-left: 0;
-    border-top: 1px solid var(--line-subtle);
-  }
-  .stark-datum-strip > div:nth-child(4) {
-    border-top: 1px solid var(--line-subtle);
   }
   .focus-aside {
     position: static;
@@ -2962,9 +2759,6 @@ html[data-theme="ironman"] .skill-items li {
   .hero-section h1 {
     font-size: clamp(3.3rem, 15vw, 4.8rem);
   }
-  .hero-edition-ironman h1 {
-    font-size: clamp(2.4rem, 12.4vw, 4.8rem);
-  }
   .portrait-stage {
     height: 224px;
   }
@@ -2980,23 +2774,6 @@ html[data-theme="ironman"] .skill-items li {
     display: block;
     margin-left: 0;
     margin-top: 4px;
-  }
-  .stark-hero-grid,
-  .barca-editorial-grid {
-    padding-block: 28px 24px;
-    gap: 28px;
-  }
-  .stark-datum-strip {
-    grid-template-columns: 1fr 1fr;
-  }
-  .stark-datum-strip > div {
-    padding: 16px 12px;
-  }
-  .stark-datum-strip > div:nth-child(odd) {
-    padding-left: 0;
-  }
-  .barca-pitch-plane {
-    min-height: 320px;
   }
 
   .focus-section,
@@ -3098,4 +2875,12 @@ html[data-theme="ironman"] .skill-items li {
   .primary:hover {
     transform: none !important;
   }
+}
+
+/* The Iron Man and Barcelona home pages live in editions/. */
+.edition-loading {
+  min-height: 100vh;
+}
+html:is([data-theme="ironman"], [data-theme="barcelona"]) .professional-edition {
+  visibility: hidden;
 }

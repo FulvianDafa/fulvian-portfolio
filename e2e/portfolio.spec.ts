@@ -103,9 +103,32 @@ test("Iron Man edition reports recovery and false positives together", async ({
 }) => {
   await useTheme(page, "ironman");
   await page.goto("/");
-  const metrics = page.locator(".stark-datum-strip");
+  const metrics = page.locator(".im-metrics");
   await expect(metrics).toContainText("92.31%");
   await expect(metrics).toContainText("11.46%");
+});
+
+test("Iron Man healing lab heals, fails, and shows a false positive", async ({
+  page,
+}) => {
+  await useTheme(page, "ironman");
+  await page.goto("/");
+  const lab = page.locator(".im-lab");
+  await expect(lab).toHaveAttribute("data-outcome", "healed");
+  await lab.getByRole("button", { name: "Reword the button" }).click();
+  await expect(lab).toHaveAttribute("data-outcome", "failed");
+  await lab.getByRole("button", { name: "Add a lookalike" }).click();
+  await expect(lab).toHaveAttribute("data-outcome", "wrong");
+  await lab.getByRole("button", { name: "Rename its id" }).click();
+  await expect(lab).toHaveAttribute("data-outcome", "found");
+});
+
+test("Iron Man project picker opens the chosen case study", async ({ page }) => {
+  await useTheme(page, "ironman");
+  await page.goto("/");
+  await page.getByRole("button", { name: /Sapi Berkah Amanah/ }).click();
+  await page.getByRole("link", { name: "Open case study" }).click();
+  await expect(page).toHaveURL("/projects/sapi-berkah-amanah");
 });
 
 test("Barcelona anthem stays silent until play is pressed", async ({
@@ -114,17 +137,26 @@ test("Barcelona anthem stays silent until play is pressed", async ({
   await page.goto("/");
   await page.getByRole("button", { name: /Change theme/ }).click();
   await page.getByRole("radio", { name: /FC Barcelona/ }).click();
-  const play = page.getByRole("button", { name: "Play Anthem" });
-  await expect(play).toBeVisible();
-  await expect(page.locator(".barca-equalizer")).toHaveAttribute(
-    "data-playing",
-    "false",
-  );
-  await play.click();
-  await expect(page.locator(".barca-equalizer")).toHaveAttribute(
-    "data-playing",
-    "true",
-  );
+  await page.getByRole("button", { name: "Play Anthem" }).click();
+  await expect(
+    page.getByRole("button", { name: "Pause Anthem" }),
+  ).toBeVisible();
+});
+
+test("Barcelona penalty game counts five shots and restarts", async ({
+  page,
+}) => {
+  await useTheme(page, "barcelona");
+  await page.goto("/");
+  const game = page.locator(".fcb-game");
+  for (let shot = 1; shot <= 5; shot++) {
+    await game.getByRole("button", { name: "Shoot top left" }).click();
+    await expect(game.locator('li:not([data-shot="none"])')).toHaveCount(shot);
+    await expect(game.locator(".fcb-goal")).toHaveAttribute("data-flying", "false");
+  }
+  await expect(game.getByRole("status")).toContainText("of 5 scored");
+  await game.getByRole("button", { name: "Play again" }).click();
+  await expect(game.locator('li[data-shot="none"]')).toHaveCount(5);
 });
 
 test("mobile menu navigates to a section", async ({ page, isMobile }) => {
