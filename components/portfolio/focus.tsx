@@ -19,7 +19,7 @@ export function Focus() {
           </h2>
           <p className="focus-lead">
             These are my two main areas. I have also handled requirements and
-            project coordination.
+            project management.
           </p>
         </div>
 

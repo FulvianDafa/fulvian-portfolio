@@ -74,7 +74,7 @@ export const projects: Project[] = [
       "A savings/payment-plan style feature for future sacrificial animal purchases is planned.",
     summary:
       "A client-facing cattle and sacrificial animal catalog, with orders continued through WhatsApp.",
-    tags: ["Vue.js", "Laravel backend/admin", "Project coordination"],
+    tags: ["Vue.js", "Laravel backend/admin", "Project management"],
     problem:
       "The client needed a website where customers could browse animals and continue an order conversation.",
     contribution: [
@@ -88,7 +88,7 @@ export const projects: Project[] = [
   {
     id: "04",
     roleDescription:
-      "My work centered on requirements, system analysis, project coordination, and quality assurance. Frontend and backend development were coordinated with the team, with occasional technical contributions from me.",
+      "My work centered on requirements, system analysis, project management, and quality assurance. Frontend and backend development were coordinated with the team, with occasional technical contributions from me.",
     slug: "lims",
     approach:
       "Start with stakeholder requirements, translate them into a system scope, coordinate implementation, and validate behavior through manual and automated testing.",
