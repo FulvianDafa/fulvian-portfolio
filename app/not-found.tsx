@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Header } from "@/components/portfolio/header";
 import { Footer } from "@/components/portfolio/contact";
 
@@ -13,9 +12,9 @@ export default function NotFound() {
           Return to the case study index to inspect the four documented
           projects.
         </p>
-        <Link href="/#projects" className="button primary">
+        <a href="/#projects" className="button primary">
           Return to case studies
-        </Link>
+        </a>
       </main>
       <Footer />
     </>

@@ -1,0 +1,157 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test, type Page } from "@playwright/test";
+import { profile } from "../lib/portfolio/profile";
+import { projects } from "../lib/portfolio/projects";
+import { THEME_STORAGE_KEY, portfolioThemes } from "../lib/portfolio/themes";
+
+const useTheme = (page: Page, theme: string) =>
+  page.addInitScript(([key, value]) => localStorage.setItem(key, value), [
+    THEME_STORAGE_KEY,
+    theme,
+  ]);
+
+test.use({ contextOptions: { reducedMotion: "reduce" } });
+
+test("home states the target role and leads with the research", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    /QA engineer\s*who builds\./,
+  );
+  await expect(page.locator(".project-card h3").first()).toHaveText(
+    "Self-Healing Selenium Research",
+  );
+});
+
+test("discipline filter shows only matching case studies", async ({ page }) => {
+  const expected = projects.filter((p) => p.disciplines.includes("Quality"));
+  await page.goto("/");
+  await page
+    .getByRole("group", { name: "Filter projects by discipline" })
+    .getByRole("button", { name: "Quality" })
+    .click();
+  await expect(page.locator(".project-card h3")).toHaveText(
+    expected.map((p) => p.title),
+  );
+});
+
+test("concept diagrams fit inside their cards at every width", async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(isMobile, "Resizes the desktop viewport through all breakpoints.");
+  await page.goto("/");
+  for (const width of [360, 390, 700, 901, 1000, 1121, 1280, 1440]) {
+    await page.setViewportSize({ width, height: 800 });
+    const clipped = await page
+      .locator(".project-visual")
+      .evaluateAll((plates) =>
+        plates
+          .filter((plate) => {
+            const edge = plate.getBoundingClientRect().right;
+            return [...plate.querySelectorAll("*")].some(
+              (node) => node.getBoundingClientRect().right > edge,
+            );
+          })
+          .map((plate) => plate.className),
+      );
+    expect(clipped, `clipped at ${width}px`).toEqual([]);
+  }
+});
+
+test("contact section links to the GitHub profile and both emails", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const contact = page.locator("#contact");
+  await expect(
+    contact.getByRole("link", { name: "GitHub Profile" }),
+  ).toHaveAttribute("href", profile.github);
+  for (const { address } of profile.emails) {
+    await expect(contact.getByRole("link", { name: address })).toHaveAttribute(
+      "href",
+      `mailto:${address}`,
+    );
+  }
+});
+
+for (const project of projects) {
+  test(`case study opens from its card: ${project.slug}`, async ({ page }) => {
+    await page.goto("/");
+    await page
+      .getByRole("link", { name: project.title, exact: true })
+      .click();
+    await expect(page).toHaveURL(`/projects/${project.slug}`);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+      project.title,
+    );
+    await expect(page.locator(".project-visual > div")).toHaveCount(2);
+  });
+}
+
+test("unknown case study returns 404", async ({ page }) => {
+  const response = await page.goto("/projects/does-not-exist");
+  expect(response?.status()).toBe(404);
+});
+
+test("Iron Man edition reports recovery and false positives together", async ({
+  page,
+}) => {
+  await useTheme(page, "ironman");
+  await page.goto("/");
+  const metrics = page.locator(".stark-datum-strip");
+  await expect(metrics).toContainText("92.31%");
+  await expect(metrics).toContainText("11.46%");
+});
+
+test("Barcelona anthem stays silent until play is pressed", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: /Change theme/ }).click();
+  await page.getByRole("radio", { name: /FC Barcelona/ }).click();
+  const play = page.getByRole("button", { name: "Play Anthem" });
+  await expect(play).toBeVisible();
+  await expect(page.locator(".barca-equalizer")).toHaveAttribute(
+    "data-playing",
+    "false",
+  );
+  await play.click();
+  await expect(page.locator(".barca-equalizer")).toHaveAttribute(
+    "data-playing",
+    "true",
+  );
+});
+
+test("mobile menu navigates to a section", async ({ page, isMobile }) => {
+  test.skip(!isMobile, "The menu button only exists on small screens.");
+  await page.goto("/");
+  await page.getByRole("button", { name: "Open navigation menu" }).click();
+  await page
+    .getByRole("navigation", { name: "Mobile navigation" })
+    .getByRole("link", { name: "Experience" })
+    .click();
+  await expect(page.getByRole("dialog")).toBeHidden();
+  await expect(page.locator("#experience")).toBeInViewport();
+});
+
+for (const { id } of portfolioThemes) {
+  test(`${id} theme fits the screen and passes axe WCAG A/AA`, async ({
+    page,
+  }) => {
+    await useTheme(page, id);
+    await page.goto("/");
+    await expect(page.locator("html")).toHaveAttribute("data-theme", id);
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(0);
+    const { violations } = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
+      .analyze();
+    expect(
+      violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join()}`),
+    ).toEqual([]);
+  });
+}

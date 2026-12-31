@@ -18,8 +18,8 @@ const themeInitScript = `
 `;
 
 export const metadata: Metadata = {
-  title: "Fulvian: Software Engineering, Quality & Delivery",
-  description: "Mochammad Fulvian Dafa Pranaja's portfolio across software engineering, quality assurance, project ownership, web development, and delivery.",
+  title: "Fulvian: QA Engineer Who Builds",
+  description: "Portfolio of Mochammad Fulvian Dafa Pranaja, a QA engineer who also builds web apps: test automation, self-healing Selenium research, and four case studies.",
   robots: { index: false, follow: false },
   icons: {
     icon: "/favicon.svg",

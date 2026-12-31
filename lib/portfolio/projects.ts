@@ -4,6 +4,34 @@ export const projects: Project[] = [
   {
     id: "01",
     roleDescription:
+      "I implemented and evaluated the self-healing WebDriver wrapper and developed the primary Anugrah Jaya system under test. Two QA practitioners provided validation feedback.",
+    slug: "self-healing-selenium",
+    approach:
+      "Wrap WebDriver lookups with compatible-candidate filtering and weighted similarity matching, then evaluate locator recovery through controlled DOM changes and CSV logs.",
+    status:
+      "Implemented and evaluated as academic research. Results are limited to the evaluated dataset and scenarios; recovery does not guarantee correct element selection.",
+    title: "Self-Healing Selenium Research",
+    role: "Research / Quality Engineering",
+    category: "Research",
+    disciplines: ["Research", "Quality"],
+    context: "Implemented & evaluated",
+    summary:
+      "Recovering broken DOM locators with similarity matching, inside the Selenium workflow.",
+    tags: ["Java 21", "Selenium", "Maven", "Similarity matching"],
+    problem:
+      "A changed element ID or DOM structure can break an automated test even when the application's behavior stays the same.",
+    contribution: [
+      "Built a WebDriver wrapper with candidate filtering and weighted text, locator, and position similarity.",
+      "Implemented element profiles, DOM mutation scenarios, and CSV logging for recovery outcomes.",
+      "Evaluated 104 healing attempts across 23 systems under test and collected feedback from two QA practitioners.",
+    ],
+    outcome:
+      "96 of 104 attempts recovered (92.31% HSR). The 96 accepted recoveries included 11 false positives, giving an FPR of 11.46%.",
+    note: "Academic research. Results describe the evaluated dataset, not guaranteed performance on every website.",
+  },
+  {
+    id: "02",
+    roleDescription:
       "My work centered on requirements, system analysis, project coordination, and quality assurance. Frontend and backend development were coordinated with the team, with occasional technical contributions from me.",
     slug: "lims",
     approach:
@@ -34,7 +62,7 @@ export const projects: Project[] = [
       "Project progress was presented to stakeholders, and revisions were coordinated from their feedback.",
   },
   {
-    id: "02",
+    id: "03",
     roleDescription:
       "I managed the project and built the client-facing Vue.js frontend in a two-person team. Laravel was used for the backend/admin; that project technology is separate from my frontend contribution.",
     slug: "sapi-berkah-amanah",
@@ -65,7 +93,7 @@ export const projects: Project[] = [
       "Customers can browse the animal catalog and continue the ordering process through WhatsApp.",
   },
   {
-    id: "03",
+    id: "04",
     roleDescription:
       "I independently handled requirement understanding, UI/design, frontend and backend implementation, and deployment.",
     slug: "digital-archive",
@@ -88,34 +116,6 @@ export const projects: Project[] = [
     ],
     outcome:
       "After implementation, personnel from another section expressed interest in a similar system for their area.",
-  },
-  {
-    id: "04",
-    roleDescription:
-      "I implemented and evaluated the self-healing WebDriver wrapper and developed the primary Anugrah Jaya system under test. Two QA practitioners provided validation feedback.",
-    slug: "self-healing-selenium",
-    approach:
-      "Wrap WebDriver lookups with compatible-candidate filtering and weighted similarity matching, then evaluate locator recovery through controlled DOM changes and CSV logs.",
-    status:
-      "Implemented and evaluated as academic research. Results are limited to the evaluated dataset and scenarios; recovery does not guarantee correct element selection.",
-    title: "Self-Healing Selenium Research",
-    role: "Research / Quality Engineering",
-    category: "Research",
-    disciplines: ["Research", "Quality"],
-    context: "Implemented & evaluated",
-    summary:
-      "Recovering broken DOM locators with similarity matching, inside the Selenium workflow.",
-    tags: ["Java 21", "Selenium", "Maven", "Similarity matching"],
-    problem:
-      "A changed element ID or DOM structure can break an automated test even when the application's behavior stays the same.",
-    contribution: [
-      "Built a WebDriver wrapper with candidate filtering and weighted text, locator, and position similarity.",
-      "Implemented element profiles, DOM mutation scenarios, and CSV logging for recovery outcomes.",
-      "Evaluated 104 healing attempts across 23 systems under test and collected feedback from two QA practitioners.",
-    ],
-    outcome:
-      "96 of 104 attempts recovered (92.31% HSR). The 96 accepted recoveries included 11 false positives, giving an FPR of 11.46%.",
-    note: "Academic research. Results describe the evaluated dataset, not guaranteed performance on every website.",
   },
 ];
 

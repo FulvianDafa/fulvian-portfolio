@@ -53,12 +53,6 @@ export function ThemeStageBar() {
               type="button"
               className="stage-audio-btn"
               onClick={() => portfolioAudio.toggleMute(theme)}
-              aria-pressed={!audio.muted}
-              aria-label={
-                audio.muted
-                  ? "Enable transition sound effects"
-                  : "Mute transition sound effects"
-              }
             >
               {audio.muted ? (
                 <VolumeX size={13} aria-hidden="true" />
@@ -104,12 +98,6 @@ export function ThemeStageBar() {
               type="button"
               className="stage-audio-btn barca-play-btn"
               onClick={() => portfolioAudio.toggleBarcaAnthem()}
-              aria-pressed={audio.playing}
-              aria-label={
-                audio.playing
-                  ? "Pause Cant del Barça anthem"
-                  : "Play Cant del Barça anthem"
-              }
             >
               {audio.playing ? (
                 <Pause size={12} aria-hidden="true" />

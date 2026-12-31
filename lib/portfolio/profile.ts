@@ -10,7 +10,7 @@ export const profile = {
   },
   cv: null as string | null,
   linkedIn: null as string | null,
-  github: "https://github.com/FulvianDafa/fulvian-portfolio",
+  github: "https://github.com/FulvianDafa",
   emails: [
     { label: "Personal email", address: "fulviandafa23@gmail.com" },
     { label: "Academic email", address: "fulvian.dafa23@upi.edu" },
@@ -19,10 +19,10 @@ export const profile = {
 
 export const focusAreas = [
   {
-    title: "Requirements & Systems Analysis",
-    short: "Understand the problem.",
+    title: "Quality Engineering",
+    short: "Question. Test. Refine.",
     description:
-      "Turn stakeholder conversations into requirements and a clearer picture of how the system should work.",
+      "Check behavior through manual testing, automation, and research. Treat test results as evidence to investigate.",
   },
   {
     title: "Software Development",
@@ -31,10 +31,10 @@ export const focusAreas = [
       "Translate requirements into usable interfaces and web systems, with contributions grounded in each project’s scope.",
   },
   {
-    title: "Quality Engineering",
-    short: "Question. Test. Refine.",
+    title: "Requirements & Systems Analysis",
+    short: "Understand the problem.",
     description:
-      "Check behavior through manual testing, automation, and research. Treat test results as evidence to investigate.",
+      "Turn stakeholder conversations into requirements and a clearer picture of how the system should work.",
   },
   {
     title: "Project Coordination",

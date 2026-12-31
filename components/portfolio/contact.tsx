@@ -1,5 +1,4 @@
 import { ArrowUpRight, Download } from "lucide-react";
-import Link from "next/link";
 import { profile } from "@/lib/portfolio/profile";
 
 export function Contact() {
@@ -32,7 +31,7 @@ export function Contact() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                GitHub Repository <ArrowUpRight size={15} aria-hidden="true" />
+                GitHub Profile <ArrowUpRight size={15} aria-hidden="true" />
               </a>
               {profile.linkedIn && (
                 <a
@@ -68,9 +67,9 @@ export function Contact() {
 export function Footer() {
   return (
     <footer className="container site-footer">
-      <Link className="wordmark" href="/" aria-label="Fulvian home">
+      <a className="wordmark" href="/" aria-label="Fulvian home">
         fulvian<span>.</span>
-      </Link>
+      </a>
       <p>{profile.name}</p>
       <a href="#main">Back to top</a>
     </footer>

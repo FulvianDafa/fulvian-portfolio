@@ -127,13 +127,9 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
       if (next === theme && transitionPhase === "idle") return;
       clearTimers();
 
-      // Trigger themed audio right on the user click gesture!
-      if (next === "barcelona") {
-        void portfolioAudio.startBarcaAnthem();
-      } else {
-        portfolioAudio.stopBarcaAnthem();
-        portfolioAudio.playTransitionSfx(next);
-      }
+      // The Barcelona anthem only starts from its own play button.
+      portfolioAudio.stopBarcaAnthem();
+      portfolioAudio.playTransitionSfx(next);
 
       const reduced =
         typeof window !== "undefined" &&

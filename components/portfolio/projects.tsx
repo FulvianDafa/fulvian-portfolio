@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { filters, projects } from "@/lib/portfolio/projects";
 import { ProjectVisual } from "./project-visual";
 import { SectionHeading } from "./section-heading";
@@ -115,12 +114,12 @@ export function Projects() {
                     <span className="project-index">{project.id}</span>
                   </p>
                   <h3>
-                    <Link
+                    <a
                       href={`/projects/${project.slug}`}
                       data-cursor="view"
                     >
                       {project.title}
-                    </Link>
+                    </a>
                   </h3>
                   <p className="project-role">{project.role}</p>
                   <p className="project-summary">{project.summary}</p>
@@ -129,15 +128,19 @@ export function Projects() {
                       <li key={tag}>{tag}</li>
                     ))}
                   </ul>
-                  <Link
+                  <a
                     className="case-link"
                     data-cursor="view"
                     href={`/projects/${project.slug}`}
-                    aria-label={`${ctaLabel}: ${project.title}`}
                   >
-                    <span>{ctaLabel}</span>
-                    <span className="case-code eyebrow">/{project.slug}</span>
-                  </Link>
+                    <span>
+                      {ctaLabel}
+                      <span className="sr-only">: {project.title}</span>
+                    </span>
+                    <span className="case-code eyebrow" aria-hidden="true">
+                      /{project.slug}
+                    </span>
+                  </a>
                 </div>
               </article>
             );
