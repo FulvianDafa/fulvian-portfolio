@@ -141,9 +141,6 @@ export default async function ProjectPage({ params }: Props) {
                     Mean healing time: 11.77 s; median: 5.80 s. Practitioner
                     validation: 92.50% from two QA reviewers.
                   </p>
-                  <a href="/#research" className="text-link">
-                    Read the research spotlight
-                  </a>
                 </>
               )}
             </section>

@@ -12,8 +12,7 @@ export const profile = {
   linkedIn: null as string | null,
   github: "https://github.com/FulvianDafa",
   emails: [
-    { label: "Personal email", address: "fulviandafa23@gmail.com" },
-    { label: "Academic email", address: "fulvian.dafa23@upi.edu" },
+    { label: "Email", address: "fulviandafa23@gmail.com" },
   ],
 };
 

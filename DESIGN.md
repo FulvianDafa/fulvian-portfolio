@@ -43,6 +43,7 @@ Each edition stays within 2 to 3 core colors plus 1 deliberate accent, verified 
 
 - **Iron Man** (`editions/ironman/`): hot-rod red, gold, and ice in Saira. A WebGL point-cloud reactor separates into four layers on scroll, one per focus area. Projects sit on armor plates, and a small lab runs a simplified version of the healing algorithm.
 - **Barcelona** (`editions/barcelona/`): shirt stripes, grass green, and ticket yellow in Archivo. Skills form a line-up that changes shape, projects are match tickets, research results fill 104 seats, roles are player cards, and a penalty game is there for fun. Play opens the club's official anthem video from YouTube in a small player, and the hero stripes bounce until it is stopped.
+- **Choosing a theme**: the professional header holds navigation only. Every theme is listed in the footer and in the mobile menu; the two editions keep a switcher in their own header so visitors can always leave. The choice is saved in the browser.
 - **Limits**: no endless animation (the reactor draws only when something changes), full reduced-motion layouts, keyboard access to every control, and a visible fan-made notice.
 
 ## Written Rationale (R-31 & Purpose-Gate Decisions)

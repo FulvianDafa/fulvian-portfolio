@@ -9,12 +9,11 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
-import { MobileThemePicker, ThemeSwitcher } from "./theme-switcher";
+import { ThemePicker } from "./theme-switcher";
 import { ThemeStageBar } from "./theme-stage-bar";
 
 const nav = [
   { id: "projects", label: "Work" },
-  { id: "research", label: "Research" },
   { id: "experience", label: "Experience" },
   { id: "skills", label: "Skills" },
 ];
@@ -105,7 +104,6 @@ export function Header({ home = false }: { home?: boolean }) {
             ))}
           </nav>
           <div className="header-actions">
-            <ThemeSwitcher />
             <a
               className="header-contact"
               href={href("contact")}
@@ -146,7 +144,7 @@ export function Header({ home = false }: { home?: boolean }) {
               >
                 <DialogTitle>Navigation</DialogTitle>
                 <DialogDescription>
-                  Case studies, research, experience, and theme editions.
+                  Case studies, experience, skills, and themes.
                 </DialogDescription>
                 <nav aria-label="Mobile navigation">
                   {[...nav, { id: "contact", label: "Contact" }].map(
@@ -165,7 +163,7 @@ export function Header({ home = false }: { home?: boolean }) {
                     ),
                   )}
                 </nav>
-                <MobileThemePicker />
+                <ThemePicker />
               </DialogContent>
             </Dialog>
           </div>
