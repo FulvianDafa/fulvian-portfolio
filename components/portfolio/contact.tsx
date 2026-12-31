@@ -10,17 +10,21 @@ export function Contact() {
       aria-labelledby="contact-title"
     >
       <div className="container">
-        <p className="eyebrow" data-reveal>06 / START A CONVERSATION</p>
+        <p className="eyebrow" data-reveal>
+          06 / DIRECT CONTACT
+        </p>
         <div className="contact-layout">
           <div data-reveal>
             <h2 id="contact-title">
-              Good software.
+              Good software
               <br />
-              <span>Starts with a conversation.</span>
+              <span>
+                <em>starts with a conversation.</em>
+              </span>
             </h2>
             <p>
-              Let’s talk about requirements, development, quality,
-              <br className="desktop-break" /> or the research behind this work.
+              Reach out about requirements, web development, quality assurance,
+              or the self-healing testing research behind this portfolio.
             </p>
             <div className="social-links">
               <a
@@ -28,7 +32,7 @@ export function Contact() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                GitHub / Source <ArrowUpRight size={16} aria-hidden="true" />
+                GitHub Repository <ArrowUpRight size={15} aria-hidden="true" />
               </a>
               {profile.linkedIn && (
                 <a
@@ -36,22 +40,22 @@ export function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  LinkedIn <ArrowUpRight size={16} aria-hidden="true" />
+                  LinkedIn <ArrowUpRight size={15} aria-hidden="true" />
                 </a>
               )}
               {profile.cv && (
                 <a href={profile.cv} download>
-                  Download CV <Download size={16} aria-hidden="true" />
+                  Download CV <Download size={15} aria-hidden="true" />
                 </a>
               )}
             </div>
           </div>
+
           <div className="contact-links" data-reveal data-reveal-delay="1">
             {profile.emails.map((email) => (
               <a href={`mailto:${email.address}`} key={email.address}>
                 <span>{email.label}</span>
                 <strong>{email.address}</strong>
-                <ArrowUpRight size={23} aria-hidden="true" />
               </a>
             ))}
           </div>
@@ -68,7 +72,7 @@ export function Footer() {
         fulvian<span>.</span>
       </Link>
       <p>{profile.name}</p>
-      <a href="#main">Back to top ↑</a>
+      <a href="#main">Back to top</a>
     </footer>
   );
 }

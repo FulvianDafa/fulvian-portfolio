@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const project = projects.find((item) => item.slug === slug);
   return {
     title: project
-      ? `${project.title} — Fulvian`
-      : "Project not found — Fulvian",
+      ? `${project.title} | Fulvian`
+      : "Project not found | Fulvian",
     description: project?.summary,
     robots: { index: false, follow: false },
   };
@@ -31,7 +31,7 @@ export default async function ProjectPage({ params }: Props) {
       <Header />
       <main id="main" className="case-study container" tabIndex={-1}>
         <Link href="/#projects" className="back-link">
-          <ArrowLeft size={17} aria-hidden="true" /> Back to selected work
+          <ArrowLeft size={16} aria-hidden="true" /> Back to selected work
         </Link>
         <header className="case-header">
           <p className="eyebrow accent">
@@ -63,7 +63,7 @@ export default async function ProjectPage({ params }: Props) {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Visit website <ArrowUpRight size={15} aria-hidden="true" />
+                    Visit live site <ArrowUpRight size={15} aria-hidden="true" />
                   </a>
                 </dd>
               </div>
@@ -75,14 +75,14 @@ export default async function ProjectPage({ params }: Props) {
           <nav className="case-toc" aria-label="Case study contents">
             <p className="eyebrow">IN THIS STUDY</p>
             {[
-              "Overview",
+              "Context",
               "Problem",
               "My Role",
               "Approach",
               "My Contributions",
               "Outcome",
               "Technology",
-              "Limitations & Current Status",
+              "Scope & Current Status",
             ].map((title, i) => (
               <a key={title} href={`#study-${i}`}>
                 {title}
@@ -91,8 +91,8 @@ export default async function ProjectPage({ params }: Props) {
           </nav>
           <div className="case-body">
             <section id="study-0">
-              <p className="eyebrow">01 / OVERVIEW</p>
-              <h2>The context.</h2>
+              <p className="eyebrow">01 / CONTEXT</p>
+              <h2>Project background.</h2>
               <p>{project.summary}</p>
             </section>
             <section id="study-1">
@@ -107,14 +107,14 @@ export default async function ProjectPage({ params }: Props) {
             </section>
             <section id="study-3">
               <p className="eyebrow">04 / APPROACH</p>
-              <h2>From understanding to validation.</h2>
+              <h2>From requirements to validation.</h2>
               <p>{project.approach}</p>
               {project.id === "04" && (
                 <p>
                   Similarity weights: text 50%, locator 30%, position 20%.
                   Acceptance threshold: 0.50. Text scoring combines Levenshtein
                   similarity, token coverage, and substring matching. Available
-                  weights are normalized when historical information is missing.
+                  weights are normalized when historical attributes are missing.
                 </p>
               )}
             </section>
@@ -143,8 +143,7 @@ export default async function ProjectPage({ params }: Props) {
                     validation: 92.50% from two QA reviewers.
                   </p>
                   <Link href="/#research" className="text-link">
-                    Read the research spotlight{" "}
-                    <ArrowUpRight size={16} aria-hidden="true" />
+                    Read the research spotlight
                   </Link>
                 </>
               )}
@@ -152,19 +151,19 @@ export default async function ProjectPage({ params }: Props) {
             <section id="study-6">
               <p className="eyebrow">07 / TECHNOLOGY</p>
               <h2>Tools in context.</h2>
-              <div className="tags">
+              <ul className="tags" aria-label="Project technologies">
                 {project.tags.map((tag) => (
-                  <span key={tag}>{tag}</span>
+                  <li key={tag}>{tag}</li>
                 ))}
-              </div>
+              </ul>
               <p className="scope-note">
                 Project technologies are listed for context. My personal
                 contribution is described in the role and contributions above.
               </p>
             </section>
             <section id="study-7">
-              <p className="eyebrow">08 / LIMITATIONS & CURRENT STATUS</p>
-              <h2>The scope of this work.</h2>
+              <p className="eyebrow">08 / SCOPE &amp; CURRENT STATUS</p>
+              <h2>Documented boundaries.</h2>
               <p>{project.status}</p>
               {project.note && <p>{project.note}</p>}
               {project.roadmap && (
@@ -185,14 +184,14 @@ export default async function ProjectPage({ params }: Props) {
         </div>
         <nav className="case-pagination" aria-label="More projects">
           <Link href="/#projects">
-            <ArrowLeft size={18} aria-hidden="true" /> All selected work
+            <ArrowLeft size={17} aria-hidden="true" /> All case studies
           </Link>
           <Link href={`/projects/${next.slug}`}>
             <span>
               <small>Next study</small>
               {next.title}
             </span>
-            <ArrowRight size={22} aria-hidden="true" />
+            <ArrowRight size={19} aria-hidden="true" />
           </Link>
         </nav>
       </main>

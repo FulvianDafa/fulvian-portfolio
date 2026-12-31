@@ -9,7 +9,7 @@ const nativeSelector =
 const textSelector =
   'p, h1, h2, h3, h4, h5, h6, li, dt, dd, label, pre, code, blockquote, figcaption, span, strong, em, small, table, .tags, [data-cursor="text"]';
 
-/** Optional enhancement: native cursor remains the default until first paint. */
+/** Progressive enhancement: native pointer stays active until mouse input begins. */
 export function CustomCursor() {
   const root = useRef<HTMLDivElement>(null);
   const dot = useRef<HTMLDivElement>(null);
@@ -184,7 +184,7 @@ export function CustomCursor() {
       <div className="custom-cursor-dot" ref={dot} />
       <div className="custom-cursor-ring" ref={ring}>
         <div className="custom-cursor-ring-visual">
-          <span className="custom-cursor-label">VIEW ↗</span>
+          <span className="custom-cursor-label">OPEN</span>
         </div>
       </div>
     </div>

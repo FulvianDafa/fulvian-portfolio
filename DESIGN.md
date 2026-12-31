@@ -1,0 +1,50 @@
+# Fulvian Portfolio: Design System & Direction
+
+## Design Read
+
+Reading this as: Personal software engineering, systems analysis, and quality engineering portfolio for hiring managers, engineering leads, and clients, in a sculptural multi-edition editorial design language, dial `ENERGY 3 / RHYTHM 3 / MOTION 2`.
+
+- **Dial**: `ENERGY 3 / RHYTHM 3 / MOTION 2`
+- **Identity Motif**: Numbered archival specification ledger (`01` to `06`) paired with edition-specific architectural plates (Editorial Arch, Stark Precision Blueprint, and Camp Nou 1-2-1 Tactical Pitch).
+
+## Four Curated Editions
+
+Each edition stays within 2 to 3 core colors plus 1 deliberate accent, verified against WCAG AA (4.5:1 normal text, 3.0:1 large text and non-text UI boundaries).
+
+1. **Editorial Dark (`default`)**
+   - Base: Charcoal ink `#101210` and surface `#171a16`
+   - Muted text: `#a7aea0` (8.25:1 on base)
+   - Accent: Botanical electric lime `#c7f36b` (14.75:1 on base; `#18200c` on lime at 13.16:1)
+   - Voice: High-contrast grotesk display paired with italic editorial serif second lines.
+
+2. **Archival Light (`light`)**
+   - Base: Warm archival paper `#f6f4ed` and card `#ffffff`
+   - Muted text: `#555d4e` (6.23:1 on paper)
+   - Accent: Deep botanical moss `#275816` (7.65:1 on paper; `#f7faf3` on moss at 7.65:1)
+   - Voice: Print-inspired technical monograph on warm paper.
+
+3. **Iron Man (`ironman`)**
+   - Base: Brushed obsidian `#110b0c` and dark alloy `#191012`
+   - Secondary structural tone: Stark crimson `#6e151b` (reserved for top datum hairline and closing contact band)
+   - Muted text: `#c7b5b0` (9.90:1 on base)
+   - Accent: Brushed titanium gold `#f0c25b` (11.67:1 on base; `#200a0b` on gold at 11.33:1), with ice cyan `#7ce8ff` confined strictly inside the SVG Arc Reactor schematic focal point.
+   - Voice: DIN-inspired industrial typography (`Bahnschrift`) and open aerospace blueprint drafting (single-layer hairlines, zero nested boxes).
+
+4. **FC Barcelona (`barcelona`)**
+   - Base: Midnight Blau `#0a1122` and surface `#101a33`
+   - Secondary structural tones: Heritage Blau `#143b7d` and Grana `#8c113b` (confined to the 3px top stadium ribbon, tactical pitch markers, and closing band)
+   - Muted text: `#aab8d6` (9.44:1 on base)
+   - Accent: Crest champagne gold `#edc132` (11.00:1 on base; `#101524` on gold at 10.63:1)
+   - Voice: Athletic display headlines paired with heritage italic serif accents, frameless 1-2-1 Cruyff Diamond pitch diagram, and integrated *Cant del Barça* audio strip.
+
+## Written Rationale (R-31 & Purpose-Gate Decisions)
+
+- **Color & Gradients (R-01)**: Solid matte surfaces keep long-form case studies legible; subtle gradients appear only inside the Hero architectural plate and the closing Contact band in Iron Man and Barcelona editions to separate the closing call-to-action from the body.
+- **Icons (R-04)**: Decorative section and bullet icons are omitted so numerals and typography carry hierarchy; functional icons appear only on interactive audio controls, theme trigger, mobile menu button, directional primary CTA, and external-site indicators.
+- **Typography (R-06)**: Pairing tight grotesk/industrial display headings (`Segoe UI Variable Display` / `Bahnschrift`) with italic serif contrast lines (`Iowan Old Style` / `Palatino Linotype` / `Georgia`) gives editorial character without external font blocking; monospace is restricted to short index codes and quantitative metrics (`tabular-nums`).
+- **Backgrounds (R-07)**: Page backgrounds stay solid matte without decorative graph-paper grids; subtle drafting lines appear only inside the abstract project concept diagrams to frame node relationships.
+- **Button Arrows (R-08)**: Downward arrow appears only on the primary Hero CTA to signal scrolling to the case studies, and `↗` appears exclusively on external outbound links (`GitHub` and `sapiberkahamanah.com`) to indicate opening a new tab.
+- **Glassmorphism (R-10)**: Backdrop blur is applied solely to the sticky `.site-header` so scrolling content softens cleanly beneath navigation.
+- **Shadows & Glow (R-12, R-13)**: Cards sit flat on the ground plane; shadow is reserved for the floating theme popover and mobile navigation dialog to mark overlay elevation, and subtle glow is confined solely to the SVG Arc Reactor core in Iron Man edition.
+- **Section Rhythm & Hierarchy (R-05, R-14)**: Every section uses a distinct layout tailored to its content: sculptural Hero masthead, sticky-left + numbered-row Focus list, flagship wide row + catalogue Selected Work, 2-column tabbed Research band, 3-column CV ledger Experience, horizontal specification table Skills, and high-contrast Contact band.
+- **Motion (R-19)**: Scroll reveals run once below the fold (`520ms`), the Iron Man Arc Reactor executes a single `1.8s` calibration lock on mount (no endless loops), `TypedDescriptor` provides an explicit pause button, and the Barcelona equalizer animates only during active audio playback beside its Pause button.

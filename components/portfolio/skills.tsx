@@ -12,23 +12,33 @@ export function Skills() {
         number="05"
         label="SKILLS & TOOLS"
         id="skills-title"
-        description="Grounded in project work, research, and hands-on experience. Each case study explains my scope."
+        description="Grounded in project delivery, research, and hands-on QA work. Each case study details my personal scope."
       >
         A practical toolkit.
         <br />
-        <span>An iterative mindset.</span>
+        <span>
+          <em>An iterative mindset.</em>
+        </span>
       </SectionHeading>
-      <div className="skills-grid">
+
+      <div className="skills-table">
         {skillGroups.map((group, i) => (
-          <article className="skill-column" key={group.title} data-reveal data-reveal-delay={i}>
-            <span className="eyebrow accent">0{i + 1}</span>
-            <h3>{group.title}</h3>
-            <ul>
+          <div
+            className="skill-row"
+            key={group.title}
+            data-reveal
+            data-reveal-delay={i % 2}
+          >
+            <div className="skill-row-head">
+              <span className="eyebrow accent">0{i + 1}</span>
+              <h3>{group.title}</h3>
+            </div>
+            <ul className="skill-items">
               {group.skills.map((skill) => (
                 <li key={skill}>{skill}</li>
               ))}
             </ul>
-          </article>
+          </div>
         ))}
       </div>
     </section>

@@ -2,16 +2,32 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import { filters, projects } from "@/lib/portfolio/projects";
 import { ProjectVisual } from "./project-visual";
 import { SectionHeading } from "./section-heading";
+import { usePortfolioTheme } from "./theme-provider";
 
 export function Projects() {
+  const { theme } = usePortfolioTheme();
   const [filter, setFilter] = useState<string>("All");
   const visible = projects.filter(
     (project) => filter === "All" || project.disciplines.includes(filter),
   );
+
+  const sectionLabel =
+    theme === "ironman"
+      ? "ENGINEERING DOSSIERS"
+      : theme === "barcelona"
+        ? "MATCHDAY REPORTS"
+        : "SELECTED WORK";
+
+  const ctaLabel =
+    theme === "ironman"
+      ? "Inspect Dossier"
+      : theme === "barcelona"
+        ? "Read Match Report"
+        : "Read Case Study";
+
   return (
     <section
       id="projects"
@@ -20,14 +36,17 @@ export function Projects() {
     >
       <SectionHeading
         number="02"
-        label="SELECTED WORK"
+        label={sectionLabel}
         id="projects-title"
-        description="A closer look at the context, my contributions, and the outcome of each project."
+        description="Context, personal contributions, and documented outcomes across four systems."
       >
         Built with purpose.
         <br />
-        <span>Tested with care.</span>
+        <span>
+          <em>Tested with care.</em>
+        </span>
       </SectionHeading>
+
       <div className="filter-bar" data-reveal>
         <div
           role="group"
@@ -37,6 +56,7 @@ export function Projects() {
           {filters.map((discipline) => (
             <button
               key={discipline}
+              type="button"
               className={filter === discipline ? "selected" : ""}
               aria-pressed={filter === discipline}
               onClick={() => setFilter(discipline)}
@@ -53,40 +73,77 @@ export function Projects() {
           ))}
         </div>
         <p className="result-count" role="status" aria-live="polite">
-          {visible.length} {visible.length === 1 ? "project" : "projects"}
+          Showing {visible.length} of {projects.length}{" "}
+          {visible.length === 1 ? "study" : "studies"}
         </p>
       </div>
-      <div className="project-grid">
-        {visible.map((project, index) => (
-          <article key={project.id} className="project-card" data-reveal data-reveal-delay={index % 2}>
-            <ProjectVisual project={project} />
-            <div className="project-content">
-              <p className="category-label">
-                {project.category}
-                <span>{project.id}</span>
-              </p>
-              <h3>
-                <Link href={`/projects/${project.slug}`} data-cursor="view">{project.title}</Link>
-              </h3>
-              <p className="project-role">{project.role}</p>
-              <p className="project-summary">{project.summary}</p>
-              <div className="tags">
-                {project.tags.map((tag) => (
-                  <span key={tag}>{tag}</span>
-                ))}
-              </div>
-              <Link
-                className="case-link"
-                data-cursor="view"
-                href={`/projects/${project.slug}`}
-                aria-label={`Explore Project: ${project.title}`}
+
+      {visible.length === 0 ? (
+        <div className="projects-empty" role="status">
+          <p>No case studies match the selected discipline filter.</p>
+          <button
+            type="button"
+            className="button primary"
+            onClick={() => setFilter("All")}
+          >
+            Show all {projects.length} case studies
+          </button>
+        </div>
+      ) : (
+        <div
+          className={`project-grid${visible.length >= 3 ? " has-flagship" : ""}`}
+        >
+          {visible.map((project, index) => {
+            const isFlagship = index === 0 && visible.length >= 2;
+            return (
+              <article
+                key={project.id}
+                className={`project-card${isFlagship ? " is-flagship" : ""}`}
+                data-reveal
+                data-reveal-delay={index % 2}
               >
-                Explore Project <ArrowUpRight size={19} aria-hidden="true" />
-              </Link>
-            </div>
-          </article>
-        ))}
-      </div>
+                <ProjectVisual project={project} />
+                <div className="project-content">
+                  <p className="category-label">
+                    <span>
+                      {isFlagship && theme === "ironman"
+                        ? `PRIMARY DOSSIER · ${project.category}`
+                        : isFlagship && theme === "barcelona"
+                          ? `FEATURED FIXTURE · ${project.category}`
+                          : project.category}
+                    </span>
+                    <span className="project-index">{project.id}</span>
+                  </p>
+                  <h3>
+                    <Link
+                      href={`/projects/${project.slug}`}
+                      data-cursor="view"
+                    >
+                      {project.title}
+                    </Link>
+                  </h3>
+                  <p className="project-role">{project.role}</p>
+                  <p className="project-summary">{project.summary}</p>
+                  <ul className="tags" aria-label="Project scope and tools">
+                    {project.tags.map((tag) => (
+                      <li key={tag}>{tag}</li>
+                    ))}
+                  </ul>
+                  <Link
+                    className="case-link"
+                    data-cursor="view"
+                    href={`/projects/${project.slug}`}
+                    aria-label={`${ctaLabel}: ${project.title}`}
+                  >
+                    <span>{ctaLabel}</span>
+                    <span className="case-code eyebrow">/{project.slug}</span>
+                  </Link>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      )}
     </section>
   );
 }

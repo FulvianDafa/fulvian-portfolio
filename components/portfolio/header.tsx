@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type MouseEvent } from "react";
-import { ArrowUpRight, Menu } from "lucide-react";
+import { Menu } from "lucide-react";
 import {
   Dialog,
   DialogContent,
@@ -9,6 +9,8 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import { MobileThemePicker, ThemeSwitcher } from "./theme-switcher";
+import { ThemeStageBar } from "./theme-stage-bar";
 
 const nav = [
   { id: "projects", label: "Work" },
@@ -22,6 +24,7 @@ export function Header({ home = false }: { home?: boolean }) {
   const [active, setActive] = useState("");
   const destination = useRef<string | null>(null);
   const href = (id: string) => `${home ? "" : "/"}#${id}`;
+
   useEffect(() => {
     if (!home) return;
     const nodes = [...nav, { id: "contact" }]
@@ -34,8 +37,10 @@ export function Header({ home = false }: { home?: boolean }) {
       const current = nodes
         .filter((node) => node.getBoundingClientRect().top <= marker)
         .at(-1);
-      const atBottom = window.scrollY > 0 &&
-        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      const atBottom =
+        window.scrollY > 0 &&
+        window.scrollY + window.innerHeight >=
+          document.documentElement.scrollHeight - 2;
       setActive(atBottom ? "contact" : current?.id ?? "");
     };
     const scheduleUpdate = () => {
@@ -44,7 +49,6 @@ export function Header({ home = false }: { home?: boolean }) {
     updateActive();
     window.addEventListener("scroll", scheduleUpdate, { passive: true });
     window.addEventListener("resize", scheduleUpdate);
-    // Filtering work or switching research tabs changes section positions.
     const observer = new ResizeObserver(scheduleUpdate);
     const main = document.getElementById("main");
     if (main) observer.observe(main);
@@ -56,18 +60,29 @@ export function Header({ home = false }: { home?: boolean }) {
     };
   }, [home]);
 
-  const selectMobileSection = (event: MouseEvent<HTMLAnchorElement>, id: string) => {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const selectMobileSection = (
+    event: MouseEvent<HTMLAnchorElement>,
+    id: string,
+  ) => {
+    if (
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    )
+      return;
     if (home) {
       event.preventDefault();
       destination.current = id;
     }
     setMenuOpen(false);
   };
+
   return (
     <>
       <a href="#main" className="skip-link">
-        Skip to content
+        Skip to main content
       </a>
       <header className="site-header">
         <div className="header-inner">
@@ -89,57 +104,73 @@ export function Header({ home = false }: { home?: boolean }) {
               </a>
             ))}
           </nav>
-          <a
-            className="header-contact"
-            href={href("contact")}
-            aria-current={active === "contact" ? "location" : undefined}
-          >
-            Let’s Connect <ArrowUpRight size={16} aria-hidden="true" />
-          </a>
-          <Dialog open={menuOpen} onOpenChange={setMenuOpen}>
-            <DialogTrigger asChild>
-              <button className="mobile-menu" aria-label="Open navigation">
-                <Menu size={23} aria-hidden="true" />
-              </button>
-            </DialogTrigger>
-            <DialogContent
-              className="nav-dialog"
-              onCloseAutoFocus={(event) => {
-                const id = destination.current;
-                if (!id) return;
-                event.preventDefault();
-                destination.current = null;
-                // Wait until the dialog releases its scroll lock and focus trap.
-                window.requestAnimationFrame(() => {
-                  const target = document.getElementById(id);
-                  if (!target) return;
-                  if (window.location.hash !== `#${id}`) window.history.pushState(null, "", `#${id}`);
-                  target.tabIndex = -1;
-                  target.focus({ preventScroll: true });
-                  target.scrollIntoView({ block: "start" });
-                });
-              }}
+          <div className="header-actions">
+            <ThemeSwitcher />
+            <a
+              className="header-contact"
+              href={href("contact")}
+              aria-current={active === "contact" ? "location" : undefined}
             >
-              <DialogTitle>Explore the portfolio</DialogTitle>
-              <DialogDescription>
-                Work, research, and the thinking behind it.
-              </DialogDescription>
-              <nav aria-label="Mobile navigation">
-                {[...nav, { id: "contact", label: "Contact" }].map((item) => (
-                  <a
-                    key={item.id}
-                    onClick={(event) => selectMobileSection(event, item.id)}
-                    href={href(item.id)}
-                    aria-current={active === item.id ? "location" : undefined}
-                  >
-                    {item.label}
-                    <ArrowUpRight size={18} aria-hidden="true" />
-                  </a>
-                ))}
-              </nav>
-            </DialogContent>
-          </Dialog>
+              Contact
+            </a>
+            <Dialog open={menuOpen} onOpenChange={setMenuOpen}>
+              <DialogTrigger asChild>
+                <button
+                  type="button"
+                  className="mobile-menu"
+                  aria-label="Open navigation menu"
+                >
+                  <Menu size={18} aria-hidden="true" />
+                  <span>Menu</span>
+                </button>
+              </DialogTrigger>
+              <DialogContent
+                className="nav-dialog"
+                onCloseAutoFocus={(event) => {
+                  const id = destination.current;
+                  if (!id) return;
+                  event.preventDefault();
+                  destination.current = null;
+                  // Wait for Radix Dialog to release scroll lock before moving focus.
+                  window.requestAnimationFrame(() => {
+                    const target = document.getElementById(id);
+                    if (!target) return;
+                    if (window.location.hash !== `#${id}`) {
+                      window.history.pushState(null, "", `#${id}`);
+                    }
+                    target.tabIndex = -1;
+                    target.focus({ preventScroll: true });
+                    target.scrollIntoView({ block: "start" });
+                  });
+                }}
+              >
+                <DialogTitle>Navigation</DialogTitle>
+                <DialogDescription>
+                  Case studies, research, experience, and theme editions.
+                </DialogDescription>
+                <nav aria-label="Mobile navigation">
+                  {[...nav, { id: "contact", label: "Contact" }].map(
+                    (item, index) => (
+                      <a
+                        key={item.id}
+                        onClick={(event) => selectMobileSection(event, item.id)}
+                        href={href(item.id)}
+                        aria-current={
+                          active === item.id ? "location" : undefined
+                        }
+                      >
+                        <span>{item.label}</span>
+                        <small className="eyebrow">0{index + 2}</small>
+                      </a>
+                    ),
+                  )}
+                </nav>
+                <MobileThemePicker />
+              </DialogContent>
+            </Dialog>
+          </div>
         </div>
+        <ThemeStageBar />
       </header>
     </>
   );
