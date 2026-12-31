@@ -17,7 +17,7 @@ test("home states the target role and leads with the research", async ({
 }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-    /QA engineer\s*who builds\./,
+    /Software\s*engineer\./,
   );
   await expect(page.locator(".project-card h3").first()).toHaveText(
     "Self-Healing Selenium Research",

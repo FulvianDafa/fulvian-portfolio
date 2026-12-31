@@ -2,7 +2,7 @@
 
 ## Design Read
 
-Reading this as: Personal portfolio of a QA engineer who also builds web apps, for hiring managers, engineering leads, and clients, in a sculptural multi-edition editorial design language, dial `ENERGY 3 / RHYTHM 3 / MOTION 2`.
+Reading this as: Personal portfolio of a software engineer, for hiring managers, engineering leads, and clients, in a sculptural multi-edition editorial design language, dial `ENERGY 3 / RHYTHM 3 / MOTION 2`.
 
 - **Dial**: `ENERGY 3 / RHYTHM 3 / MOTION 2`
 - **Identity Motif**: Numbered archival specification ledger (`01` to `06`) paired with edition-specific architectural plates (Editorial Arch, Stark Precision Blueprint, and Camp Nou 1-2-1 Tactical Pitch).

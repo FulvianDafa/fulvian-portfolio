@@ -32,34 +32,27 @@ export const projects: Project[] = [
   {
     id: "02",
     roleDescription:
-      "My work centered on requirements, system analysis, project coordination, and quality assurance. Frontend and backend development were coordinated with the team, with occasional technical contributions from me.",
-    slug: "lims",
+      "I independently handled requirement understanding, UI/design, frontend and backend implementation, and deployment.",
+    slug: "digital-archive",
     approach:
-      "Start with stakeholder requirements, translate them into a system scope, coordinate implementation, and validate behavior through manual and automated testing.",
+      "Carry the internal document-management need through requirement understanding, UI design, Laravel implementation, and deployment.",
     status:
-      "Stakeholder review and feedback-driven revisions are documented. A final release status and production impact have not been documented.",
-    title: "Laboratory Information Management System (LIMS)",
-    category: "Delivery & quality",
-    disciplines: ["Delivery", "Quality"],
-    context: "Laboratory system",
-    role: "Project Manager & QA",
+      "The system was implemented and deployed. Interest from another section is documented; adoption counts and performance metrics are not available.",
+    title: "Digital Archive System",
+    category: "Full-stack development",
+    disciplines: ["Development", "Delivery"],
+    context: "Internal system",
+    role: "Full-Stack Developer",
     summary:
-      "A system for laboratory document tracking and management, shaped through stakeholder requirements, team coordination, and testing.",
-    tags: [
-      "Requirement analysis",
-      "System analysis",
-      "Manual testing",
-      "Playwright",
-    ],
-    problem: "The laboratory needed a system to track and manage documents.",
+      "An independently developed Laravel system for internal document management and archival needs.",
+    tags: ["Laravel", "UI/design", "Full-stack development", "Deployment"],
+    problem: "An internal team needed a way to manage and archive documents.",
     contribution: [
-      "Discussed and gathered requirements with stakeholders, then performed system analysis.",
-      "Coordinated frontend and backend development, project progress, and direct stakeholder communication; occasionally contributed to technical work.",
-      "Performed manual testing and built test automation using Playwright.",
-      "Presented project progress in Jakarta to 11 stakeholders, including division leadership, and coordinated revisions based on their feedback.",
+      "Independently handled requirement understanding and UI/design.",
+      "Built the frontend and backend using Laravel, then handled deployment.",
     ],
     outcome:
-      "Project progress was presented to stakeholders, and revisions were coordinated from their feedback.",
+      "After implementation, personnel from another section expressed interest in a similar system for their area.",
   },
   {
     id: "03",
@@ -95,27 +88,34 @@ export const projects: Project[] = [
   {
     id: "04",
     roleDescription:
-      "I independently handled requirement understanding, UI/design, frontend and backend implementation, and deployment.",
-    slug: "digital-archive",
+      "My work centered on requirements, system analysis, project coordination, and quality assurance. Frontend and backend development were coordinated with the team, with occasional technical contributions from me.",
+    slug: "lims",
     approach:
-      "Carry the internal document-management need through requirement understanding, UI design, Laravel implementation, and deployment.",
+      "Start with stakeholder requirements, translate them into a system scope, coordinate implementation, and validate behavior through manual and automated testing.",
     status:
-      "The system was implemented and deployed. Interest from another section is documented; adoption counts and performance metrics are not available.",
-    title: "Digital Archive System",
-    category: "Full-stack development",
-    disciplines: ["Development", "Delivery"],
-    context: "Internal system",
-    role: "Full-Stack Developer",
+      "Stakeholder review and feedback-driven revisions are documented. A final release status and production impact have not been documented.",
+    title: "Laboratory Information Management System (LIMS)",
+    category: "Delivery & quality",
+    disciplines: ["Delivery", "Quality"],
+    context: "Laboratory system",
+    role: "Project Manager & QA",
     summary:
-      "An independently developed Laravel system for internal document management and archival needs.",
-    tags: ["Laravel", "UI/design", "Full-stack development", "Deployment"],
-    problem: "An internal team needed a way to manage and archive documents.",
+      "A system for laboratory document tracking and management, shaped through stakeholder requirements, team coordination, and testing.",
+    tags: [
+      "Requirement analysis",
+      "System analysis",
+      "Manual testing",
+      "Playwright",
+    ],
+    problem: "The laboratory needed a system to track and manage documents.",
     contribution: [
-      "Independently handled requirement understanding and UI/design.",
-      "Built the frontend and backend using Laravel, then handled deployment.",
+      "Discussed and gathered requirements with stakeholders, then performed system analysis.",
+      "Coordinated frontend and backend development, project progress, and direct stakeholder communication; occasionally contributed to technical work.",
+      "Performed manual testing and built test automation using Playwright.",
+      "Presented project progress in Jakarta to 11 stakeholders, including division leadership, and coordinated revisions based on their feedback.",
     ],
     outcome:
-      "After implementation, personnel from another section expressed interest in a similar system for their area.",
+      "Project progress was presented to stakeholders, and revisions were coordinated from their feedback.",
   },
 ];
 

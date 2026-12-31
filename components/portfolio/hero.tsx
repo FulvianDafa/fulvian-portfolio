@@ -53,7 +53,7 @@ function IronManBlueprintHero() {
       <div className="container">
         <div className="edition-folio">
           <span className="eyebrow">
-            SPECIFICATION 03 / QUALITY ENGINEERING &amp; SOFTWARE DEVELOPMENT
+            SPECIFICATION 03 / SOFTWARE ENGINEERING
           </span>
           <span className="eyebrow hero-edition">{profile.university}</span>
         </div>
@@ -62,15 +62,15 @@ function IronManBlueprintHero() {
           <div className="stark-hero-copy">
             <p className="hero-greeting">{profile.name}</p>
             <h1 id="hero-title">
-              QA engineer
+              Software
               <br />
-              <span>who builds.</span>
+              <span>engineer.</span>
             </h1>
             <TypedDescriptor />
             <p className="hero-description">
-              I test software by hand and with Playwright, Katalon Studio, and
-              Selenium, and I build web apps with Laravel and Vue.js. My
-              research measured self-healing test locators across 23 systems.
+              I build web apps with Laravel, Vue.js, and React, from requirements
+              to deployment. My research project is a Java wrapper that repairs
+              broken Selenium locators, evaluated across 23 systems.
             </p>
             <div className="hero-actions">
               <a href="#projects" className="button primary">
@@ -231,17 +231,17 @@ function BarcelonaMatchdayHero() {
               </div>
             </div>
             <h1 id="hero-title">
-              QA engineer
+              Software
               <br />
               <span>
-                <em>who builds.</em>
+                <em>engineer.</em>
               </span>
             </h1>
             <TypedDescriptor />
             <p className="hero-description">
-              I test software by hand and with Playwright, Katalon Studio, and
-              Selenium, and I build web apps with Laravel and Vue.js. My
-              research measured self-healing test locators across 23 systems.
+              I build web apps with Laravel, Vue.js, and React, from requirements
+              to deployment. My research project is a Java wrapper that repairs
+              broken Selenium locators, evaluated across 23 systems.
             </p>
             <div className="hero-actions">
               <a href="#projects" className="button primary">
@@ -338,7 +338,7 @@ function BarcelonaMatchdayHero() {
               </a>
               <a href="#focus" className="pitch-node node-left">
                 <span className="pitch-shirt blau">02</span>
-                <strong>Software Development</strong>
+                <strong>Quality Engineering</strong>
               </a>
               <a href="#focus" className="pitch-node node-right">
                 <span className="pitch-shirt grana">03</span>
@@ -346,7 +346,7 @@ function BarcelonaMatchdayHero() {
               </a>
               <a href="#focus" className="pitch-node node-pivot">
                 <span className="pitch-shirt gold">01</span>
-                <strong>Quality Engineering</strong>
+                <strong>Software Development</strong>
               </a>
             </div>
             <div className="barca-pitch-caption">
@@ -378,7 +378,7 @@ export function Hero() {
       <div className="container">
         <div className="edition-folio" data-reveal>
           <span className="eyebrow">
-            QUALITY ENGINEERING &amp; SOFTWARE DEVELOPMENT
+            SOFTWARE ENGINEERING
           </span>
           <span className="eyebrow hero-edition">
             {theme === "light"
@@ -393,17 +393,17 @@ export function Hero() {
               Hi, I’m Fulvian.
             </p>
             <h1 id="hero-title">
-              QA engineer
+              Software
               <br />
               <span>
-                <em>who builds.</em>
+                <em>engineer.</em>
               </span>
             </h1>
             <TypedDescriptor />
             <p className="hero-description" data-reveal data-reveal-delay="1">
-              I test software by hand and with Playwright, Katalon Studio, and
-              Selenium, and I build web apps with Laravel and Vue.js. My
-              research measured self-healing test locators across 23 systems.
+              I build web apps with Laravel, Vue.js, and React, from requirements
+              to deployment. My research project is a Java wrapper that repairs
+              broken Selenium locators, evaluated across 23 systems.
             </p>
             <div className="hero-actions" data-reveal data-reveal-delay="2">
               <a href="#projects" className="button primary">

@@ -45,7 +45,7 @@ export function ThemeStageBar() {
             <span className="stage-edition-tag">EDITION 03 / STARK MK-85</span>
             <span className="stage-divider" aria-hidden="true" />
             <span className="stage-meta hide-mobile">
-              AEROSPACE &amp; QA SPECIFICATION
+              SOFTWARE SPECIFICATION
             </span>
           </div>
           <div className="stage-bar-right">

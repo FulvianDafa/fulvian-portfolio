@@ -19,16 +19,16 @@ export const profile = {
 
 export const focusAreas = [
   {
-    title: "Quality Engineering",
-    short: "Question. Test. Refine.",
-    description:
-      "Check behavior through manual testing, automation, and research. Treat test results as evidence to investigate.",
-  },
-  {
     title: "Software Development",
     short: "Build with purpose.",
     description:
       "Translate requirements into usable interfaces and web systems, with contributions grounded in each project’s scope.",
+  },
+  {
+    title: "Quality Engineering",
+    short: "Question. Test. Refine.",
+    description:
+      "Check behavior through manual testing, automation, and research. Treat test results as evidence to investigate.",
   },
   {
     title: "Requirements & Systems Analysis",
@@ -45,6 +45,17 @@ export const focusAreas = [
 ];
 
 export const skillGroups = [
+  {
+    title: "Web Development",
+    skills: [
+      "Laravel",
+      "Vue.js",
+      "React.js",
+      "Frontend development",
+      "Full-stack development",
+      "Deployment",
+    ],
+  },
   {
     title: "Quality Engineering",
     skills: [
@@ -64,17 +75,6 @@ export const skillGroups = [
       "Project coordination",
       "Stakeholder communication",
       "Client communication",
-    ],
-  },
-  {
-    title: "Web Development",
-    skills: [
-      "Laravel",
-      "Vue.js",
-      "React.js",
-      "Frontend development",
-      "Full-stack development",
-      "Deployment",
     ],
   },
   {
