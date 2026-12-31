@@ -35,12 +35,12 @@ export function Experience() {
         number="04"
         label="EXPERIENCE"
         id="experience-title"
-        description="Connecting technical implementation with the teams and stakeholders who rely on it."
+        description="Testing and frontend work at PT Ragdalion Revolusi Industri, IT support at Slog Polri."
       >
-        Across testing,
+        Two internships
         <br />
         <span>
-          <em>systems, and teams.</em>
+          <em>and IT support.</em>
         </span>
       </SectionHeading>
 

@@ -12,12 +12,12 @@ export function Skills() {
         number="05"
         label="SKILLS & TOOLS"
         id="skills-title"
-        description="Grounded in project delivery, research, and hands-on QA work. Each case study details my personal scope."
+        description="Used in the projects, internships, and research on this page."
       >
-        A practical toolkit.
+        Tools and methods
         <br />
         <span>
-          <em>An iterative mindset.</em>
+          <em>I have worked with.</em>
         </span>
       </SectionHeading>
 

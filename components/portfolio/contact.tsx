@@ -15,10 +15,10 @@ export function Contact() {
         <div className="contact-layout">
           <div data-reveal>
             <h2 id="contact-title">
-              Good software
+              Need a web developer
               <br />
               <span>
-                <em>starts with a conversation.</em>
+                <em>or QA engineer?</em>
               </span>
             </h2>
             <p>

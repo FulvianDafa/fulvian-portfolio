@@ -11,21 +11,16 @@ export function Focus() {
         <div className="focus-aside" data-reveal>
           <p className="eyebrow">01 / PROFESSIONAL FOCUS</p>
           <h2 id="focus-title">
-            The whole process.
+            Web development
             <br />
             <span>
-              <em>Thoughtfully connected.</em>
+              <em>and QA engineering.</em>
             </span>
           </h2>
           <p className="focus-lead">
-            A technical foundation that connects the problem, the people, and
-            the implementation.
+            These are my two main areas. I have also handled requirements and
+            project coordination.
           </p>
-          <ul className="principles" aria-label="Working principles">
-            <li>Clarity before complexity.</li>
-            <li>Evidence over claims.</li>
-            <li>Progress through iteration.</li>
-          </ul>
         </div>
 
         <ol className="focus-ledger">

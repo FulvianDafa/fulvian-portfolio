@@ -47,6 +47,7 @@ Each edition stays within 2 to 3 core colors plus 1 deliberate accent, verified 
 - **Glassmorphism (R-10)**: Backdrop blur is applied solely to the sticky `.site-header` so scrolling content softens cleanly beneath navigation.
 - **Shadows & Glow (R-12, R-13)**: Cards sit flat on the ground plane; shadow is reserved for the floating theme popover and mobile navigation dialog to mark overlay elevation, and subtle glow is confined solely to the SVG Arc Reactor core in Iron Man edition.
 - **Section Rhythm & Hierarchy (R-05, R-14)**: Every section uses a distinct layout tailored to its content: sculptural Hero masthead, sticky-left + numbered-row Focus list, flagship wide row + catalogue Selected Work, 2-column tabbed Research band, 3-column CV ledger Experience, horizontal specification table Skills, and high-contrast Contact band.
+- **Headings**: Section titles and taglines state a fact about the work (role, tool, project, or count) instead of a slogan.
 - **Text Size**: Readable copy, labels, and metadata are at least `12px`; only text inside the abstract concept diagrams drops to `11px`.
 - **Mobile Hero**: Below `680px` the focus summary is hidden because the full Focus section follows directly, and the portrait plate is hidden until a real photo is set.
 - **Navigation Links**: Internal links use plain `<a>` elements. `next/link` in `vinext 1.0.0-beta.5` throws in the production bundle and blocks navigation.
