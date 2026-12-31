@@ -9,7 +9,7 @@ export function Skills() {
       aria-labelledby="skills-title"
     >
       <SectionHeading
-        number="05"
+        number="04"
         label="SKILLS & TOOLS"
         id="skills-title"
         description="Used in the projects, internships, and research on this page."

@@ -1,5 +1,6 @@
 import { ArrowUpRight, Download } from "lucide-react";
 import { profile } from "@/lib/portfolio/profile";
+import { ThemePicker } from "./theme-switcher";
 
 export function Contact() {
   return (
@@ -10,7 +11,7 @@ export function Contact() {
     >
       <div className="container">
         <p className="eyebrow" data-reveal>
-          06 / DIRECT CONTACT
+          05 / DIRECT CONTACT
         </p>
         <div className="contact-layout">
           <div data-reveal>
@@ -67,6 +68,7 @@ export function Contact() {
 export function Footer() {
   return (
     <footer className="container site-footer">
+      <ThemePicker />
       <a className="wordmark" href="/" aria-label="Fulvian home">
         fulvian<span>.</span>
       </a>

@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { ArrowDownRight } from "lucide-react";
 import { focusAreas, profile } from "@/lib/portfolio/profile";
-import { usePortfolioTheme } from "./theme-provider";
 import { TypedDescriptor } from "./typed-descriptor";
 
 function Portrait() {
@@ -45,22 +44,9 @@ function Portrait() {
 }
 
 export function Hero() {
-  const { theme } = usePortfolioTheme();
-
   return (
     <section className="hero-section" aria-labelledby="hero-title">
       <div className="container">
-        <div className="edition-folio" data-reveal>
-          <span className="eyebrow">
-            WEB DEVELOPMENT &amp; QA ENGINEERING
-          </span>
-          <span className="eyebrow hero-edition">
-            {theme === "light"
-              ? "EDITION 02 / ARCHIVAL LIGHT"
-              : "EDITION 01 / EDITORIAL DARK"}
-          </span>
-        </div>
-
         <div className="hero">
           <div className="hero-main">
             <p className="hero-greeting" data-reveal>

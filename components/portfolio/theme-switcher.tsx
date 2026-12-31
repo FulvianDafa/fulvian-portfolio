@@ -86,14 +86,15 @@ export function ThemeSwitcher() {
   );
 }
 
-export function MobileThemePicker() {
+/** Every theme side by side: in the footer and in the mobile menu. */
+export function ThemePicker() {
   const { theme, themes, setTheme } = usePortfolioTheme();
 
   return (
-    <div className="mobile-theme-section">
-      <p className="eyebrow">APPEARANCE / THEME</p>
+    <div className="theme-picker">
+      <p>Theme</p>
       <div
-        className="mobile-theme-grid"
+        className="theme-picker-options"
         role="radiogroup"
         aria-label="Portfolio color theme"
       >
@@ -105,7 +106,7 @@ export function MobileThemePicker() {
               type="button"
               role="radio"
               aria-checked={selected}
-              className={`mobile-theme-chip${selected ? " selected" : ""}`}
+              className={`theme-chip${selected ? " selected" : ""}`}
               onClick={() => setTheme(option.id)}
             >
               <ThemeSwatch swatches={option.swatches} />

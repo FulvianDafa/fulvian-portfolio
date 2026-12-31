@@ -12,15 +12,12 @@ const useTheme = (page: Page, theme: string) =>
 
 test.use({ contextOptions: { reducedMotion: "reduce" } });
 
-test("home states the target role and leads with the research", async ({
+test("home states the target role and leads with the research project", async ({
   page,
 }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     /Software\s*engineer\./,
-  );
-  await expect(page.locator(".hero-section .edition-folio")).toContainText(
-    "WEB DEVELOPMENT & QA ENGINEERING",
   );
   await expect(page.locator(".project-card h3").first()).toHaveText(
     "Self-Healing Selenium Research",
@@ -63,7 +60,7 @@ test("concept diagrams fit inside their cards at every width", async ({
   }
 });
 
-test("contact section links to the GitHub profile and both emails", async ({
+test("contact section links to the GitHub profile and email", async ({
   page,
 }) => {
   await page.goto("/");
@@ -165,6 +162,19 @@ test("Barcelona penalty game counts five shots and restarts", async ({
   await expect(game.getByRole("status")).toContainText("of 5 scored");
   await game.getByRole("button", { name: "Play again" }).click();
   await expect(game.locator('li[data-shot="none"]')).toHaveCount(5);
+});
+
+test("footer theme picker opens an edition at the top and remembers it", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.locator(".site-footer").getByRole("radio", { name: "Iron Man" }).click();
+  await expect(page.locator(".im h1")).toBeInViewport();
+  await page.reload();
+  await expect(page.locator(".im h1")).toBeVisible();
+  await page.getByRole("button", { name: /Change theme/ }).click();
+  await page.getByRole("radio", { name: /Editorial Dark/ }).click();
+  await expect(page.locator("#hero-title")).toBeInViewport();
 });
 
 test("mobile menu navigates to a section", async ({ page, isMobile }) => {

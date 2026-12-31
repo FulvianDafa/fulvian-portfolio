@@ -12,8 +12,7 @@ export const profile = {
   linkedIn: null as string | null,
   github: "https://github.com/FulvianDafa",
   emails: [
-    { label: "Personal email", address: "fulviandafa23@gmail.com" },
-    { label: "Academic email", address: "fulvian.dafa23@upi.edu" },
+    { label: "Email", address: "fulviandafa23@gmail.com" },
   ],
 };
 
@@ -37,7 +36,7 @@ export const focusAreas = [
       "Turn stakeholder conversations into requirements and a clearer picture of how the system should work.",
   },
   {
-    title: "Project Coordination",
+    title: "Project Management",
     short: "LIMS, Sapi Berkah Amanah",
     description:
       "Connect stakeholders and development teams, communicate progress, and coordinate revisions through delivery.",
@@ -72,7 +71,7 @@ export const skillGroups = [
     skills: [
       "Requirement analysis",
       "System analysis",
-      "Project coordination",
+      "Project management",
       "Stakeholder communication",
       "Client communication",
     ],

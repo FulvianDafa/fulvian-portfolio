@@ -9,7 +9,7 @@ export function Experience() {
       aria-labelledby="experience-title"
     >
       <SectionHeading
-        number="04"
+        number="03"
         label="EXPERIENCE"
         id="experience-title"
         description="Testing and frontend work at PT Ragdalion Revolusi Industri, IT support at Slog Polri."

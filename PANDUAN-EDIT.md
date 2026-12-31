@@ -76,7 +76,7 @@ Jika `preview` tidak diisi, diagram CSS yang sengaja diberi label CONCEPT DIAGRA
 
 - Pengalaman terverifikasi: `components/portfolio/experience.tsx`. Tanggal tidak ditampilkan karena belum ada tanggal yang tersedia di baseline.
 - Empat kelompok skills: `lib/portfolio/profile.ts`.
-- Tab Method, Results, Limits dan konteks Anugrah Jaya: `components/portfolio/research.tsx`.
+- Riset tampil di studi kasus Self-Healing Selenium serta di tema Iron Man dan Barcelona, tidak lagi sebagai bagian beranda profesional.
 - Outcome dan detail penelitian: objek riset di `lib/portfolio/projects.ts` dan bagian penjelasan metrik di `app/projects/[slug]/page.tsx`.
 
 Angka baseline: bobot text 50%, locator 30%, position 20%; threshold 0.50; 104 attempts, 96 accepted recoveries (HSR 92.31%), termasuk 11 false positives (FPR 11.46% dari accepted recoveries). Mean 11.77 s, median 5.80 s, 23 SUT; validasi dua praktisi 92.50%. Anugrah Jaya adalah subset 13 skenario, 0% false positives, mean 2,644.8 ms. Ubah semua kemunculan terkait hanya berdasarkan bukti penelitian baru, dan tetap bedakan recovery dengan ketepatan elemen.
