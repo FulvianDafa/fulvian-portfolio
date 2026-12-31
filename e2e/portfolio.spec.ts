@@ -131,16 +131,24 @@ test("Iron Man project picker opens the chosen case study", async ({ page }) => 
   await expect(page).toHaveURL("/projects/sapi-berkah-amanah");
 });
 
-test("Barcelona anthem stays silent until play is pressed", async ({
+test("Barcelona anthem loads the official video only after play", async ({
   page,
 }) => {
+  let requests = 0;
+  await page.route("https://www.youtube.com/**", (route) => {
+    requests += 1;
+    return route.fulfill({ contentType: "text/html", body: "<title>Player</title>" });
+  });
+  await useTheme(page, "barcelona");
   await page.goto("/");
-  await page.getByRole("button", { name: /Change theme/ }).click();
-  await page.getByRole("radio", { name: /FC Barcelona/ }).click();
+  await expect(page.locator(".fcb-hero")).toBeVisible();
+  expect(requests).toBe(0);
   await page.getByRole("button", { name: "Play Anthem" }).click();
-  await expect(
-    page.getByRole("button", { name: "Pause Anthem" }),
-  ).toBeVisible();
+  const player = page.locator(".anthem-player");
+  await expect(player.locator("iframe")).toHaveAttribute("src", /embed\/9JdugskAcS0/);
+  await expect.poll(() => requests).toBe(1);
+  await page.getByRole("button", { name: "Stop Anthem" }).click();
+  await expect(player).toHaveCount(0);
 });
 
 test("Barcelona penalty game counts five shots and restarts", async ({

@@ -64,10 +64,14 @@
 .fcb-stripes span {
   flex: 1 1 0;
   background: var(--blau);
+  transform-origin: bottom;
   transition: flex-grow 420ms cubic-bezier(0.22, 1, 0.36, 1);
   animation: fcb-drop 760ms cubic-bezier(0.22, 1, 0.36, 1) calc(var(--i) * 55ms) backwards;
 }
 .fcb-stripes span:nth-child(even) { background: var(--grana); animation-name: fcb-rise; }
+/* The stripes bounce only while the visitor has the anthem playing. */
+.fcb-stripes[data-playing="true"] span { animation: fcb-bounce 500ms ease-in-out calc(var(--i) * -137ms) infinite alternate; }
+@keyframes fcb-bounce { from { transform: scaleY(1); } to { transform: scaleY(0.72); } }
 @keyframes fcb-drop { from { transform: translateY(-100%); } }
 @keyframes fcb-rise { from { transform: translateY(100%); } }
 .fcb-hero-copy { position: relative; padding: 40px max(20px, calc((100% - 1280px) / 2)) 56px; }

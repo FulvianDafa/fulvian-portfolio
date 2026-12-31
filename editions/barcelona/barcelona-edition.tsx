@@ -1,8 +1,9 @@
 "use client";
 
-import { useRef, useState, useSyncExternalStore, type CSSProperties, type PointerEvent } from "react";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from "lucide-react";
+import { useRef, useState, type CSSProperties, type PointerEvent } from "react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Play, Square } from "lucide-react";
 import "@fontsource-variable/archivo/wdth.css";
+import { useAnthemPlaying } from "@/components/portfolio/anthem-player";
 import { ThemeSwitcher } from "@/components/portfolio/theme-switcher";
 import { roles } from "@/lib/portfolio/experience";
 import { profile, skillGroups } from "@/lib/portfolio/profile";
@@ -11,14 +12,12 @@ import { portfolioAudio } from "@/lib/portfolio/theme-audio";
 import { PenaltyGame } from "./penalty-game";
 import "./barcelona.css";
 
-const isPlaying = () => portfolioAudio.getState().playing;
-
 function AnthemButton() {
-  const playing = useSyncExternalStore(portfolioAudio.subscribe, isPlaying, () => false);
+  const playing = useAnthemPlaying();
   return (
     <button type="button" className="fcb-anthem" onClick={() => portfolioAudio.toggleBarcaAnthem()}>
-      {playing ? <Pause size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />}
-      {playing ? "Pause Anthem" : "Play Anthem"}
+      {playing ? <Square size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />}
+      {playing ? "Stop Anthem" : "Play Anthem"}
     </button>
   );
 }
@@ -27,6 +26,8 @@ const stripes = Array.from({ length: 9 }, (_, i) => i);
 
 function Shirt() {
   const field = useRef<HTMLDivElement>(null);
+  const playing = useAnthemPlaying();
+
   const stretch = (event: PointerEvent<HTMLElement>) => {
     if (event.pointerType === "touch" || !field.current) return;
     const at = (event.clientX / window.innerWidth) * stripes.length - 0.5;
@@ -40,7 +41,7 @@ function Shirt() {
   };
   return (
     <section className="fcb-hero" aria-labelledby="fcb-title" onPointerMove={stretch} onPointerLeave={relax}>
-      <div ref={field} className="fcb-stripes" aria-hidden="true">
+      <div ref={field} className="fcb-stripes" data-playing={playing} aria-hidden="true">
         {stripes.map((i) => <span key={i} style={{ "--i": i } as CSSProperties} />)}
       </div>
       <div className="fcb-hero-copy">

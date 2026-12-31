@@ -42,7 +42,7 @@ Each edition stays within 2 to 3 core colors plus 1 deliberate accent, verified 
 `default` and `light` share the professional page and are the versions to send to recruiters. On the home page, `ironman` and `barcelona` are separate apps in `editions/`, each with its own layout, cards, interactions, CSS, and font. They download only when chosen, and read the same facts from `lib/portfolio/`. Case study pages stay on the shared layout with the edition palette described above.
 
 - **Iron Man** (`editions/ironman/`): hot-rod red, gold, and ice in Saira. A WebGL point-cloud reactor separates into four layers on scroll, one per focus area. Projects sit on armor plates, and a small lab runs a simplified version of the healing algorithm.
-- **Barcelona** (`editions/barcelona/`): shirt stripes, grass green, and ticket yellow in Archivo. Skills form a line-up that changes shape, projects are match tickets, research results fill 104 seats, roles are player cards, and a penalty game is there for fun.
+- **Barcelona** (`editions/barcelona/`): shirt stripes, grass green, and ticket yellow in Archivo. Skills form a line-up that changes shape, projects are match tickets, research results fill 104 seats, roles are player cards, and a penalty game is there for fun. Play opens the club's official anthem video from YouTube in a small player, and the hero stripes bounce until it is stopped.
 - **Limits**: no endless animation (the reactor draws only when something changes), full reduced-motion layouts, keyboard access to every control, and a visible fan-made notice.
 
 ## Written Rationale (R-31 & Purpose-Gate Decisions)
