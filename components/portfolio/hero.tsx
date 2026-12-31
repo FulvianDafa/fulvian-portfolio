@@ -429,10 +429,10 @@ export function Hero() {
             data-reveal
             data-reveal-delay="3"
           >
-            <p className="eyebrow">A CONNECTED APPROACH</p>
+            <p className="eyebrow">WHAT I DO</p>
             <p className="focus-intro">
-              Good software starts with understanding and gets sharper with
-              iteration.
+              I have worked as a web developer intern, an SQA intern, and a
+              project manager on two projects.
             </p>
             <ol>
               {focusAreas.map((area, i) => (

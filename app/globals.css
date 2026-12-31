@@ -1556,22 +1556,6 @@ html[data-theme="light"] .theme-popover[data-slot="popover-content"] {
   color: var(--muted-foreground);
   font-size: 0.9375rem;
 }
-.principles {
-  list-style: none;
-  padding: 20px 0 0;
-  margin: 0;
-  border-top: 1px solid var(--line-subtle);
-  display: grid;
-  gap: 10px;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--muted-foreground);
-}
-.principles li::before {
-  content: "+";
-  margin-right: 10px;
-  color: var(--primary);
-}
 .focus-ledger {
   list-style: none;
   margin: 0;

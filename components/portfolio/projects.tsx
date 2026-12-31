@@ -37,12 +37,12 @@ export function Projects() {
         number="02"
         label={sectionLabel}
         id="projects-title"
-        description="Context, personal contributions, and documented outcomes across four systems."
+        description="Each case study covers the problem, what I did, and the result."
       >
-        Built with purpose.
+        Four systems
         <br />
         <span>
-          <em>Tested with care.</em>
+          <em>I built or tested.</em>
         </span>
       </SectionHeading>
 

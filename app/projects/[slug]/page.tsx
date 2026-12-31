@@ -96,7 +96,7 @@ export default async function ProjectPage({ params }: Props) {
             </section>
             <section id="study-1">
               <p className="eyebrow">02 / PROBLEM</p>
-              <h2>What needed to change.</h2>
+              <h2>Why it was needed.</h2>
               <p>{project.problem}</p>
             </section>
             <section id="study-2">
@@ -106,7 +106,7 @@ export default async function ProjectPage({ params }: Props) {
             </section>
             <section id="study-3">
               <p className="eyebrow">04 / APPROACH</p>
-              <h2>From requirements to validation.</h2>
+              <h2>How it was done.</h2>
               <p>{project.approach}</p>
               {project.slug === "self-healing-selenium" && (
                 <p>
@@ -119,7 +119,7 @@ export default async function ProjectPage({ params }: Props) {
             </section>
             <section id="study-4">
               <p className="eyebrow">05 / MY CONTRIBUTIONS</p>
-              <h2>The work I carried out.</h2>
+              <h2>What I did.</h2>
               <ul>
                 {project.contribution.map((item) => (
                   <li key={item}>{item}</li>
@@ -128,7 +128,7 @@ export default async function ProjectPage({ params }: Props) {
             </section>
             <section id="study-5" className="case-outcome">
               <p className="eyebrow">06 / OUTCOME</p>
-              <h2>What the evidence shows.</h2>
+              <h2>What came out of it.</h2>
               <p>{project.outcome}</p>
               {project.slug === "self-healing-selenium" && (
                 <>
@@ -149,7 +149,7 @@ export default async function ProjectPage({ params }: Props) {
             </section>
             <section id="study-6">
               <p className="eyebrow">07 / TECHNOLOGY</p>
-              <h2>Tools in context.</h2>
+              <h2>Tools and methods.</h2>
               <ul className="tags" aria-label="Project technologies">
                 {project.tags.map((tag) => (
                   <li key={tag}>{tag}</li>
@@ -162,7 +162,7 @@ export default async function ProjectPage({ params }: Props) {
             </section>
             <section id="study-7">
               <p className="eyebrow">08 / SCOPE &amp; CURRENT STATUS</p>
-              <h2>Documented boundaries.</h2>
+              <h2>Where it stands now.</h2>
               <p>{project.status}</p>
               {project.note && <p>{project.note}</p>}
               {project.roadmap && (

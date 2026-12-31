@@ -20,25 +20,25 @@ export const profile = {
 export const focusAreas = [
   {
     title: "Web Development",
-    short: "Build with purpose.",
+    short: "Laravel, Vue.js, React",
     description:
       "Translate requirements into usable interfaces and web systems, with contributions grounded in each project’s scope.",
   },
   {
     title: "QA Engineering",
-    short: "Question. Test. Refine.",
+    short: "Playwright, Katalon, Selenium",
     description:
       "Check behavior through manual testing, automation, and research. Treat test results as evidence to investigate.",
   },
   {
     title: "Requirements & Systems Analysis",
-    short: "Understand the problem.",
+    short: "LIMS, Digital Archive",
     description:
       "Turn stakeholder conversations into requirements and a clearer picture of how the system should work.",
   },
   {
     title: "Project Coordination",
-    short: "Keep the work connected.",
+    short: "LIMS, Sapi Berkah Amanah",
     description:
       "Connect stakeholders and development teams, communicate progress, and coordinate revisions through delivery.",
   },
